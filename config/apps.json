@@ -1,0 +1,70 @@
+[
+  {
+    "name": "Animeko",
+    "bundleIdentifier": "org.animeko.animeko",
+    "developerName": "open-ani",
+    "repo": "open-ani/animeko",
+    "assetPattern": "^ani-\\d+\\.\\d+\\.\\d+.*\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
+    "tintColor": "6FB3E8",
+    "subtitle": "一站式弹幕追番平台",
+    "localizedDescription": "集找番、追番、看番于一体的追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。",
+    "minOSVersion": "16.0"
+  },
+  {
+    "name": "Hitode",
+    "bundleIdentifier": "org.hitode.launcher",
+    "developerName": "hitode-project",
+    "repo": "hitode-project/hitode",
+    "assetPattern": "^Hitode-.*-ios\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
+    "tintColor": "2E3A66",
+    "subtitle": "在 iPhone / iPad 上运行 Windows 视觉小说",
+    "localizedDescription": "基于自研 x86 → ARM64 JIT 与 Wine 的 Windows 视觉小说运行器，支持 Metal 渲染、存档同步、光盘镜像与 VNDB 元数据。需要 iOS 16.2 及以上与 A12 及以上设备，JIT 需配合 StikDebug 使用。",
+    "minOSVersion": "16.2",
+    "appPermissions": {
+      "entitlements": [
+        {
+          "name": "com.apple.developer.kernel.increased-memory-limit"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Madeira",
+    "bundleIdentifier": "com.willfaust.madeora",
+    "developerName": "willfaust",
+    "repo": "willfaust/Madeira",
+    "assetPattern": "^Madeira-.*\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+    "tintColor": "7B68EE",
+    "subtitle": "在 iOS 上运行 Windows PC 游戏",
+    "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
+    "minOSVersion": "18.0",
+    "appPermissions": {
+      "entitlements": [
+        {
+          "name": "com.apple.security.cs.allow-jit"
+        },
+        {
+          "name": "com.apple.developer.kernel.increased-memory-limit"
+        },
+        {
+          "name": "com.apple.developer.kernel.extended-virtual-addressing"
+        }
+      ]
+    }
+  },
+  {
+    "name": "Kazumi",
+    "bundleIdentifier": "com.example.kazumi",
+    "developerName": "Predidit",
+    "repo": "Predidit/Kazumi",
+    "assetPattern": "^Kazumi_ios_.*_no_sign\\.ipa$",
+    "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+    "tintColor": "7CC576",
+    "subtitle": "自定义规则的番剧采集与在线观看",
+    "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。",
+    "minOSVersion": "15.0"
+  }
+]
