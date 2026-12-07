@@ -1,9 +1,9 @@
 {
   "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
-  "name": "VentanYu 自用 IPA 源",
+  "name": "v's SideStore Source",
   "identifier": "com.ventanyu.sidestore-source",
-  "subtitle": "个人自用 SideStore 源",
-  "description": "自动同步 Animeko、Hitode、Madeira、Kazumi 上游 Release 的个人自用源。",
+  "subtitle": "Personal use SideStore source",
+  "description": "自动同步开源 iOS 项目 Release 的自用源。",
   "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
   "website": "https://github.com/VentanYu/side-store-source"
 }
