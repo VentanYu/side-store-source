@@ -1,4 +1,4 @@
-# VentanYu 自用 IPA 源
+# 自用侧载源
 
 SideStore / AltStore 自动更新的个人侧载源，自动从上游 GitHub Release 同步 `.ipa` 元数据。
 
