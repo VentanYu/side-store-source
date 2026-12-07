@@ -14,17 +14,8 @@ logging.basicConfig(
 logger = logging.getLogger("source_sync")
 
 CONFIG_PATH = "config/apps.json"
+SOURCE_METADATA_PATH = "config/source.json"
 OUTPUT_SOURCE_PATH = "source.json"
-
-SOURCE_METADATA = {
-    "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
-    "name": "VentanYu 自用 IPA 源",
-    "identifier": "com.ventanyu.sidestore-source",
-    "subtitle": "个人自用 SideStore 源",
-    "description": "自动同步 Animeko、Hitode、Madeira、Kazumi 上游 Release 的个人自用源。",
-    "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
-    "website": "https://github.com/VentanYu/side-store-source"
-}
 
 def get_headers() -> Dict[str, str]:
     headers = {
@@ -174,12 +165,16 @@ def process_app(app_conf: Dict[str, Any]) -> Optional[Dict[str, Any]]:
         return None
 
 def main():
-    if not os.path.exists(CONFIG_PATH):
-        logger.error("Config file not found: %s", CONFIG_PATH)
-        sys.exit(1)
+    for config_path in (CONFIG_PATH, SOURCE_METADATA_PATH):
+        if not os.path.exists(config_path):
+            logger.error("Config file not found: %s", config_path)
+            sys.exit(1)
 
     with open(CONFIG_PATH, "r", encoding="utf-8") as f:
         app_configs = json.load(f)
+
+    with open(SOURCE_METADATA_PATH, "r", encoding="utf-8") as f:
+        source_metadata = json.load(f)
 
     apps_data = []
     for conf in app_configs:
@@ -188,7 +183,7 @@ def main():
             apps_data.append(app_result)
 
     final_source = {
-        **SOURCE_METADATA,
+        **source_metadata,
         "apps": apps_data,
         "news": []
     }
