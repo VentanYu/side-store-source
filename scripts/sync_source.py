@@ -4,6 +4,7 @@ import os
 import re
 import sys
 from typing import Any, Dict, List, Optional
+from urllib.parse import urlparse
 import requests
 
 logging.basicConfig(
@@ -15,7 +16,11 @@ logger = logging.getLogger("source_sync")
 
 CONFIG_PATH = "config/apps.json"
 SOURCE_METADATA_PATH = "config/source.json"
+MIRROR_CONFIG_PATH = "config/mirrors.json"
 OUTPUT_SOURCE_PATH = "source.json"
+
+RAW_GITHUB_HOSTS = {"raw.githubusercontent.com", "raw.github.com"}
+PROBE_TIMEOUT = (5, 15)
 
 def get_headers() -> Dict[str, str]:
     headers = {
@@ -26,6 +31,132 @@ def get_headers() -> Dict[str, str]:
     if token:
         headers["Authorization"] = f"Bearer {token}"
     return headers
+
+def load_mirrors() -> List[str]:
+    if not os.path.exists(MIRROR_CONFIG_PATH):
+        logger.warning("Mirror config not found: %s; GitHub URLs will not be mirrored.", MIRROR_CONFIG_PATH)
+        return []
+
+    try:
+        with open(MIRROR_CONFIG_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+    except (OSError, json.JSONDecodeError) as e:
+        logger.warning("Failed to load mirror config %s: %s; GitHub URLs will not be mirrored.", MIRROR_CONFIG_PATH, e)
+        return []
+
+    raw_mirrors = data.get("mirrors", []) if isinstance(data, dict) else data
+    mirrors: List[str] = []
+    for mirror in raw_mirrors:
+        if not isinstance(mirror, str) or not mirror.startswith(("http://", "https://")):
+            logger.warning("Ignoring invalid mirror prefix: %r", mirror)
+            continue
+        mirrors.append(mirror if mirror.endswith("/") else f"{mirror}/")
+    return mirrors
+
+def is_mirror_available(prefix: str, original_url: str) -> bool:
+    probe_url = f"{prefix}{original_url}"
+    try:
+        with requests.get(
+            probe_url,
+            headers={"User-Agent": "SideStore-Sync-Bot", "Range": "bytes=0-0"},
+            stream=True,
+            allow_redirects=True,
+            timeout=PROBE_TIMEOUT
+        ) as resp:
+            if resp.status_code in (200, 206) and next(resp.iter_content(1), b""):
+                return True
+    except requests.RequestException as e:
+        logger.debug("Range probe failed for %s: %s", probe_url, e)
+
+    # Some mirrors reject ranged GET probes; fall back to a HEAD request.
+    try:
+        resp = requests.head(
+            probe_url,
+            headers={"User-Agent": "SideStore-Sync-Bot"},
+            allow_redirects=True,
+            timeout=PROBE_TIMEOUT
+        )
+        return resp.status_code in (200, 206)
+    except requests.RequestException as e:
+        logger.debug("HEAD probe failed for %s: %s", probe_url, e)
+        return False
+
+def select_mirror(mirrors: List[str], sample_url: Optional[str], kind: str) -> Optional[str]:
+    if not mirrors or not sample_url:
+        logger.warning("No %s sample URL available; keeping original GitHub URLs.", kind)
+        return None
+
+    for prefix in mirrors:
+        if is_mirror_available(prefix, sample_url):
+            logger.info("Selected %s mirror: %s", kind, prefix)
+            return prefix
+        logger.warning("%s mirror unavailable: %s", kind.capitalize(), prefix)
+
+    logger.warning("All %s mirrors unavailable; falling back to original GitHub URLs.", kind)
+    return None
+
+def is_raw_github_url(url: Optional[str]) -> bool:
+    if not url:
+        return False
+    parsed = urlparse(url)
+    return parsed.scheme in ("http", "https") and parsed.netloc.lower() in RAW_GITHUB_HOSTS
+
+def is_release_github_url(url: Optional[str]) -> bool:
+    if not url:
+        return False
+    parsed = urlparse(url)
+    return (
+        parsed.scheme in ("http", "https")
+        and parsed.netloc.lower() == "github.com"
+        and "/releases/download/" in parsed.path
+    )
+
+def mirror_raw_url(url: Optional[str], prefix: Optional[str]) -> Optional[str]:
+    if prefix and is_raw_github_url(url):
+        return f"{prefix}{url}"
+    return url
+
+def mirror_release_url(url: Optional[str], prefix: Optional[str]) -> Optional[str]:
+    if prefix and is_release_github_url(url):
+        return f"{prefix}{url}"
+    return url
+
+def apply_mirrors(
+    source_metadata: Dict[str, Any],
+    apps_data: List[Dict[str, Any]],
+    mirrors: List[str]
+) -> None:
+    raw_sample = next(
+        (
+            url
+            for url in [source_metadata.get("iconURL")] + [app.get("iconURL") for app in apps_data]
+            if is_raw_github_url(url)
+        ),
+        None
+    )
+    release_sample = next(
+        (
+            url
+            for app in apps_data
+            for url in [app.get("downloadURL")] + [v.get("downloadURL") for v in app.get("versions", [])]
+            if is_release_github_url(url)
+        ),
+        None
+    )
+
+    raw_prefix = select_mirror(mirrors, raw_sample, "raw")
+    release_prefix = select_mirror(mirrors, release_sample, "release")
+
+    if raw_prefix:
+        source_metadata["iconURL"] = mirror_raw_url(source_metadata.get("iconURL"), raw_prefix)
+        for app in apps_data:
+            app["iconURL"] = mirror_raw_url(app.get("iconURL"), raw_prefix)
+
+    if release_prefix:
+        for app in apps_data:
+            app["downloadURL"] = mirror_release_url(app.get("downloadURL"), release_prefix)
+            for version in app.get("versions", []):
+                version["downloadURL"] = mirror_release_url(version.get("downloadURL"), release_prefix)
 
 def extract_app_version(tag_name: str, asset_name: str, custom_pattern: Optional[str] = None) -> str:
     if custom_pattern:
@@ -181,6 +312,8 @@ def main():
         app_result = process_app(conf)
         if app_result:
             apps_data.append(app_result)
+
+    apply_mirrors(source_metadata, apps_data, load_mirrors())
 
     final_source = {
         **source_metadata,

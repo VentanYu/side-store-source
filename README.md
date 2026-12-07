@@ -24,7 +24,7 @@ https://ventanyu.github.io/side-store-source/source.json
 > - **Hitode** 收录普通 `ios.ipa`（非 TrollStore 版），需要 iOS 16.2+、A12 及以上设备，JIT 需配合 StikDebug。
 > - **Madeira** 的 IPA 最低系统版本为 iOS 18.0，但实际运行要求 iOS 26+，且需要 JIT（StikDebug 或内置 StikJIT）；源配置中声明了 JIT / 内存相关 entitlements。
 > - **Kazumi** 使用 `_no_sign` 的未签名 IPA。
-> - 应用图标直接引用上游仓库的 `raw.githubusercontent.com` 地址，与上游文件保持同步；国内网络下可能加载较慢或失败。
+> - 应用图标与 `.ipa` 下载地址在生成 `source.json` 时会优先替换为可用的 GitHub 镜像前缀；镜像全部不可用时自动回退上游原地址。
 
 ## 3. GitHub Pages 配置
 
@@ -76,9 +76,31 @@ uv run scripts/sync_source.py
 - `minOSVersion`（可选）：写入应用及每个版本的最低系统版本。
 - `appPermissions`（可选）：需要 JIT、内存等 entitlements 的应用在此声明。
 
-`iconURL` 直接填写上游仓库图标的绝对地址（`raw.githubusercontent.com`），与上游保持同步。
+`iconURL` 直接填写上游仓库图标的绝对地址（`raw.githubusercontent.com`），与上游保持同步；镜像替换在生成 `source.json` 时自动完成，无需写进配置。
+
+### GitHub 镜像配置
+
+`config/mirrors.json` 按优先级维护镜像前缀：
+
+```json
+{
+  "mirrors": [
+    "https://ghfast.top/",
+    "https://gh-proxy.com/",
+    "https://ghproxy.net/"
+  ]
+}
+```
+
+每次同步时，脚本会分别用本次数据中的一个 `raw` 图标地址和一个 `release` 附件地址探测镜像，只发送 1 字节的 Range 请求（失败时回退 HEAD），不会下载完整文件：
+
+- `raw` 与 `release` 各自独立选出第一个可用的镜像，互不影响。
+- 选中后批量替换所有 `raw.githubusercontent.com` 图标地址和 `github.com/.../releases/download/...` 下载地址（含历史版本）。
+- 某一类镜像全部不可用时，该类保留原始 GitHub 地址。
+- `$schema`、`website` 等元数据链接不做镜像替换。
 
 ## 5. 自动化机制
 
 - **定时同步**：GitHub Actions 每 6 小时运行 `scripts/sync_source.py`，拉取上游 Release 中的 `.ipa` 元数据并生成 `source.json`。
+- **镜像加速**：生成时探测可用镜像并批量替换图标与下载地址，全部不可用则回退原地址。
 - **静态部署**：通过 GitHub Pages 分发 `source.json`，提供稳定的订阅接口。
