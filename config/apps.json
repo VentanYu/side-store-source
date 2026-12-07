@@ -57,14 +57,14 @@
   },
   {
     "name": "Kazumi",
-    "bundleIdentifier": "com.example.kazumi",
-    "developerName": "Predidit",
-    "repo": "Predidit/Kazumi",
+    "bundleIdentifier": "com.linkpass.kazumi",
+    "developerName": "LinkPass",
+    "repo": "LinkPass888/Kazumi-Swift",
     "assetPattern": "^Kazumi_ios_.*_no_sign\\.ipa$",
-    "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
-    "tintColor": "7CC576",
-    "subtitle": "自定义规则的番剧采集与在线观看",
-    "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。",
-    "minOSVersion": "15.0"
+    "iconURL": "https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/assets/images/logo/app-icon.png",
+    "tintColor": "3FBFA8",
+    "subtitle": "番剧采集与在线观看",
+    "localizedDescription": "基于自定义规则的番剧采集与在线观看客户端，带弹幕。原生 SwiftUI 实现，界面使用 iOS 26 的液态玻璃材质，随系统外观与辅助功能设置变化。",
+    "minOSVersion": "26.0"
   }
 ]

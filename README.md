@@ -17,13 +17,13 @@ https://ventanyu.github.io/side-store-source/source.json
 | **Animeko** | open-ani | 一站式弹幕追番平台 | [open-ani/animeko](https://github.com/open-ani/animeko) |
 | **Hitode** | hitode-project | 在 iPhone / iPad 上运行 Windows 视觉小说 | [hitode-project/hitode](https://github.com/hitode-project/hitode) |
 | **Madeira** | willfaust | 在 iOS 上运行 x86-64 Windows PC 游戏 | [willfaust/Madeira](https://github.com/willfaust/Madeira) |
-| **Kazumi** | Predidit | 自定义规则的番剧采集与在线观看 | [Predidit/Kazumi](https://github.com/Predidit/Kazumi) |
+| **Kazumi** | LinkPass | 原生 SwiftUI 番剧采集与在线观看 | [LinkPass888/Kazumi-Swift](https://github.com/LinkPass888/Kazumi-Swift) |
 
 > 说明：
 > - 同步脚本只跳过 draft，**不排除 prerelease**，因此上游发布 beta 时源里也会更新到 beta。
 > - **Hitode** 收录普通 `ios.ipa`（非 TrollStore 版），需要 iOS 16.2+、A12 及以上设备，JIT 需配合 StikDebug。
 > - **Madeira** 的 IPA 最低系统版本为 iOS 18.0，但实际运行要求 iOS 26+，且需要 JIT（StikDebug 或内置 StikJIT）；源配置中声明了 JIT / 内存相关 entitlements。
-> - **Kazumi** 使用 `_no_sign` 的未签名 IPA。
+> - **Kazumi** 为原生 SwiftUI 重写版（`LinkPass888/Kazumi-Swift`，Bundle ID `com.linkpass.kazumi`），使用 `_no_sign` 的未签名 IPA，需要 iOS 26+。
 > - 应用图标与 `.ipa` 下载地址在生成 `source.json` 时会优先替换为可用的 GitHub 镜像前缀；镜像全部不可用时自动回退上游原地址。
 
 ## 3. GitHub Pages 配置
