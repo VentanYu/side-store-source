@@ -102,5 +102,6 @@ uv run scripts/sync_source.py
 ## 5. 自动化机制
 
 - **定时同步**：GitHub Actions 每 6 小时运行 `scripts/sync_source.py`，拉取上游 Release 中的 `.ipa` 元数据并生成 `source.json`。
+- **即时同步**：推送到 `main` 且改动 `scripts/**`、`config/**` 或 workflow 文件时会立即触发一次同步，无需等待定时任务。
 - **镜像加速**：生成时探测可用镜像并批量替换图标与下载地址，全部不可用则回退原地址。
 - **静态部署**：通过 GitHub Pages 分发 `source.json`，提供稳定的订阅接口。

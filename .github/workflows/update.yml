@@ -1,6 +1,13 @@
 name: Auto Update SideStore Source
 
 on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/**"
+      - "config/**"
+      - ".github/workflows/update.yml"
   schedule:
     - cron: "0 */6 * * *"
   workflow_dispatch:
