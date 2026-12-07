@@ -3,7 +3,7 @@
   "name": "v's SideStore Source",
   "identifier": "com.ventanyu.sidestore-source",
   "subtitle": "Personal use SideStore source",
-  "description": "自动同步开源 iOS 项目 Release 的自用源。",
+  "description": "A self-hosted side-loading source for automatically syncing releases of open source iOS projects.",
   "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
   "website": "https://github.com/VentanYu/side-store-source"
 }
