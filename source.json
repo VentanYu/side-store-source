@@ -1,10 +1,10 @@
 {
   "$schema": "https://github.com/SideStore/sidestore-source-types/raw/main/schema.json",
-  "name": "VentanYu 自用 IPA 源",
+  "name": "v's SideStore Source",
   "identifier": "com.ventanyu.sidestore-source",
-  "subtitle": "个人自用 SideStore 源",
-  "description": "自动同步 Animeko、Hitode、Madeira、Kazumi 上游 Release 的个人自用源。",
-  "iconURL": "https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
+  "subtitle": "Personal use SideStore source",
+  "description": "A self-hosted side-loading source for automatically syncing releases of open source iOS projects.",
+  "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/SideStore/SideStore/develop/AltStore/Resources/Icons.xcassets/AppIcon.appiconset/1024.png",
   "website": "https://github.com/VentanYu/side-store-source",
   "apps": [
     {
@@ -15,16 +15,16 @@
       "version": "6.4.1",
       "versionDate": "2026-11-18T14:44:06Z",
       "versionDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-...",
-      "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+      "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
       "localizedDescription": "集找番、追番、看番于一体的追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。",
-      "iconURL": "https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "6FB3E8",
       "size": 48615556,
       "versions": [
         {
           "version": "6.4.1",
           "date": "2026-11-18T14:44:06Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.4.1/ani-6.4.1.ipa",
           "size": 48615556,
           "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-...",
           "minOSVersion": "16.0"
@@ -32,7 +32,7 @@
         {
           "version": "6.4.0",
           "date": "2026-10-24T04:52:28Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
           "size": 48615547,
           "localizedDescription": "- 加快桌面端网页视频解析速度\r\n- 优化季度拆分资源的弹幕匹配准确性\r\n- 新增通知中心与公告，可查看互动消息、举报处理结果和账号安全提醒，并按类型设置通知\r\n- 新增弹幕文字转换设置，支持按弹幕来源单独配置并预览转换效果 (#3536 by @GeneralK1ng)\r\n- iOS 支持 Anime4K 视频增强，提升视频画面清晰度 (#3606 by @black4der)\r\n- Windows 和 macOS 自动更新支持增量下载，减少下载流量并加快更新\r\n- 新增 JSON API 数据源\r\n- 修复一系列播放相关问题\r\n\r\n----\r\n\r\n- TV 端支持配置全局网络代理 (#3550 by @LoliWolf)\r\n- Android 支持通过包含 Bangumi 章节 ID 或剧集 ID 的 ani 链接打开指定剧集\r\n- 优化续播与换源体验，直接从记忆进度开始播放，减少重复缓冲并避免换源后进度回退\r\n- 优化剧集页播放器快捷键，切换标签页或关闭侧边栏后可直接操作视频，输入文字时避免误触快捷键 (#3542 by @Tsukumi233)\r\n- 修复桌面端在部分多显卡或渲染模式切换场景下视频黑屏、窗口空白的问题\r\n- 修复 Windows 退出播放页时可能卡死的问题\r\n- 修复 Windows 和 Linux 播放纯音频媒体时可能卡在加载中的问题\r\n- 修复 Android 播放部分 MKV 视频时无法显示压缩字幕的问题，支持 ASS 和 SRT 字幕\r\n- 修复 Android 暂停或播放结束后切换全屏时画面缩在左侧或被裁切的问题\r\n- 修复 Android 应用语言切换不生效的问题\r\n- 修复 Jellyfin 数据源切集后找不到下一集资源的问题\r\n- 修复部分网络环境下数据源因页面链接使用 HTTP 而无法加载的问题 (#3633 by @wdw89)\r...",
           "minOSVersion": "16.0"
@@ -40,7 +40,7 @@
         {
           "version": "6.3.0",
           "date": "2026-10-13T06:34:15Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.3.0/ani-6.3.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.3.0/ani-6.3.0.ipa",
           "size": 46485035,
           "localizedDescription": "- 数据源选择支持手动查找模式，支持直接浏览数据源剧集并记住选择，方便后续切集，同时优化 BT 资源搜索、筛选和列表展示\r\n- 新增热度排行页，可浏览完整的 Bangumi 动画热度榜\r\n- 大幅提升分季拆分放送的动画的选集准确性\r\n- Android 和 iOS 支持系统画中画播放 (#3466 by @GeneralK1ng)\r\n- 优化播放器截图体验，新增角落预览，支持查看、复制与系统分享\r\n- 观看进度支持离线处理, 上线后自动同步\r\n- 剧集列表按正片、特别篇等类型分组，上一集、下一集与自动连播只在同类型剧集之间切换\r\n- 优化 Windows 平台的兼容性和性能\r\n\r\n----\r\n\r\n新功能: \r\n- 改进在线视频插播广告过滤并默认开启，优化起播和续播速度，修复桌面端播放进度跳动，并在 iOS 提供广告过滤开关 (#3471 by @NihilDigit)\r\n- 支持折叠屏的半折叠模式，可在设置关闭 (#3446 by @U29kaXVt)\r\n- PikPak 失败时自动回退 BT 引擎 (#3444 by @NihilDigit)\r\n- Windows 支持多点触控与触控笔输入，图片查看器可双指缩放，改善触摸拖动的响应 (#3461 by @NihilDigit)\r\n- 播放器弹幕设置支持来源管理与时间校准 (#3480 by @Tsukumi233)\r\n- 重新设计数据源设置页，按订阅和自定义分组，订阅支持名称、描述、图标与详情页，可批量启用或禁用数据源，订阅内数据源改名后保留启用状态\r\n- 缓存选源支持手动查找，选定一集后可沿同一线路批量下载其他剧集\r\n- 资源自动匹配支持在主名称搜索失败时尝试季度别名和系列名，并优先使用此前搜索成功的关键词\r\n- 自动匹配与手动选集支持分段放送番剧的整季合并页及连续编号，改善后半部分的剧集对应关系\r\n- 电视版支持 An...",
           "minOSVersion": "16.0"
@@ -48,7 +48,7 @@
         {
           "version": "6.2.0",
           "date": "2026-09-26T14:00:29Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.2.0/ani-6.2.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.2.0/ani-6.2.0.ipa",
           "size": 45401084,
           "localizedDescription": "- 安卓 TV 版已发布，全新设计精美 UI，更多功能开发中\r\n- 新增显示缓冲进度条，优化缓冲机制\r\n- 新增系列关系图，直观展示正片、续集、番外与衍生作品\r\n- 新增按线路批量缓存\r\n- 支持发送自定义位置和颜色的弹幕\r\n- 搜索支持年份与季度筛选 (#3396 by @Bonger34)\r\n- 新增 GitHub 账号绑定，贡献者可认证以免除广告\r\n\r\n----\r\n\r\n- 新增 Bangumi 收藏冲突处理，可对照两侧收藏、选择保留内容或采用较新的记录，并在合并后同步刷新收藏列表\r\n- 新增「显示原名」设置，可在条目、剧集、搜索、收藏和播放等页面显示原始名称 (#3451 by @azusachino)\r\n- 桌面端图片查看器支持独立窗口、缩放、保存、复制及拖出图片到其他应用，并支持触摸板手势\r\n- 人物与角色页面支持发表评论、回复、表情、点赞和举报\r\n- 剧集卡片支持显示剧照、播放进度和已看完标记，可在设置中关闭剧照显示，翻页时及时清除上一页图片\r\n- 桌面端播放页支持拖入本地视频文件，在当前剧集中直接播放\r\n- 缓存详情页显示下载器状态、视频地址解析进度、连接情况及最近错误，便于排查下载停滞\r\n- 已缓存剧集支持显示观看进度\r\n- 账号设置支持换绑邮箱，以及在保留其他登录方式时解绑邮箱\r\n- 时间表支持显示「时间未定」，跨午夜自动切换日期，并修正剧集播出时间与开播状态判断\r\n- 首次启动直接进入主界面，网络检测失败时显示提示，主题与代理可在设置中调整\r\n- 自动选源优先使用本地缓存，在线资源无结果时可回退到 BT 资源，并优化匹配与等待策略\r\n- 优化数据源线路展示，保留网站原有名称、分组和顺序，避免同名线路被合并\r\n- 优化下载管理，批量暂停、继续和删除按操作顺序执行，减少重复创建任务，切换条目时保持标题显示\r\n- 优化列表封面加载及人物、制作人员信息缓存，减少...",
           "minOSVersion": "16.0"
@@ -56,7 +56,7 @@
         {
           "version": "6.1.0",
           "date": "2026-08-28T16:41:30Z",
-          "downloadURL": "https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/open-ani/animeko/releases/download/v6.1.0/ani-6.1.0.ipa",
           "size": 44425669,
           "localizedDescription": "- 新增画质增强(超分)，支持 Android, Windows 和 macOS (#3291 by @black4der)\r\n- 新增在线源查询缓存，有缓存时跳过查源步骤，大幅加速开播速度\r\n- 播放页新增一起看入口，全屏时隐藏悬浮窗\r\n- 优化评论功能和 UI\r\n- 支持使用 PikPak 加速缓存 BT 源 (#3141 by @NihilDigit)\r\n- 新缓存管理页面\r\n\r\n----\r\n\r\n- 条目详情页封面与角色/制作人员图片支持点击放大查看\r\n- 修复 Windows mpv 画面偏暗\r\n- 支持鼠标侧键返回上一页\r\n- 支持 mpv 内核播放器设置自定义参数\r\n- 优化 jellyfin (#3190 by @jxing7036, #3244, #3248 by @IT-BillDeng)\r\n- 修复 Windows 原生触屏一系列问题 (#3223, #3234 by @NihilDigit)\r\n- 修复 Windows 10 可能会窗口透明 (#3319 by @myouo)\r\n- 优化性能 (#3236 by @NihilDigit)\r\n- 修复 macOS x86 无法打开或闪退\r\n- 修复 macOS 可能因为音频而崩溃\r\n- 修复 BT 源播放错误或无法开始播放 (#3337 by @GrahamZen)\r\n- 支持为 BT 下载设置额外的 trackers\r\n- 修复桌面端图片比较糊\r\n- 修复一系列 Linux 问题 (#3261 by @NihilDigit)\r\n- 修复手动匹配的弹幕请求会随着换集失效 (#3254 by @GrahamZen)\r\n- 优化数据源管理页长按批量编辑功能\r\n- 修复条目详情页的剧集卡片无法长按标记看过\r\n- 修复条目详情页 Tab 换行问题 (#3229 by @arpitagarwal1301)\r\n- 修...",
           "minOSVersion": "16.0"
@@ -72,16 +72,16 @@
       "version": "0.3.1",
       "versionDate": "2026-12-04T19:14:21Z",
       "versionDescription": "Hitode 0.3.1 adds save backup and encrypted cross-device sync, macOS in-app updates, UDF and multi-disc switching, and performance and compatibility improvements. / Hitode 0.3.1 新增存档备份与加密跨端同步、macOS 应用内更新、UDF 光盘镜像与多碟切换，并提升了性能与兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Save Backup & Sync:** Added automatic save backup, import/export, and end-to-end encrypted cross-device sync over LAN, WebDAV, and S3.\r\n- **macOS In-App Updates & Launcher:** Added signed in-app updates on macOS, quick multi-disc switching, UDF optical image support, and desktop and mobile UI refinements.\r\n- **Performance & Mobile Experience:** Improved Direct3D 7/9 rendering, frame pacing, and software video decoding; reduced Android stutter, launch crashes, and touch/audio issues.\r\n- **Audio & Compatibility:** Added OpenAL support and...",
-      "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.1/Hitode-0.3.1-ios.ipa",
+      "downloadURL": "https://ghfast.top/https://github.com/hitode-project/hitode/releases/download/v0.3.1/Hitode-0.3.1-ios.ipa",
       "localizedDescription": "基于自研 x86 → ARM64 JIT 与 Wine 的 Windows 视觉小说运行器，支持 Metal 渲染、存档同步、光盘镜像与 VNDB 元数据。需要 iOS 16.2 及以上与 A12 及以上设备，JIT 需配合 StikDebug 使用。",
-      "iconURL": "https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
       "tintColor": "2E3A66",
       "size": 68409236,
       "versions": [
         {
           "version": "0.3.1",
           "date": "2026-12-04T19:14:21Z",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.1/Hitode-0.3.1-ios.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/hitode-project/hitode/releases/download/v0.3.1/Hitode-0.3.1-ios.ipa",
           "size": 68409236,
           "localizedDescription": "Hitode 0.3.1 adds save backup and encrypted cross-device sync, macOS in-app updates, UDF and multi-disc switching, and performance and compatibility improvements. / Hitode 0.3.1 新增存档备份与加密跨端同步、macOS 应用内更新、UDF 光盘镜像与多碟切换，并提升了性能与兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Save Backup & Sync:** Added automatic save backup, import/export, and end-to-end encrypted cross-device sync over LAN, WebDAV, and S3.\r\n- **macOS In-App Updates & Launcher:** Added signed in-app updates on macOS, quick multi-disc switching, UDF optical image support, and desktop and mobile UI refinements.\r\n- **Performance & Mobile Experience:** Improved Direct3D 7/9 rendering, frame pacing, and software video decoding; reduced Android stutter, launch crashes, and touch/audio issues.\r\n- **Audio & Compatibility:** Added OpenAL support and...",
           "minOSVersion": "16.2"
@@ -89,7 +89,7 @@
         {
           "version": "0.3.0",
           "date": "2026-11-27T15:58:25Z",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.3.0/Hitode-0.3.0-ios.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/hitode-project/hitode/releases/download/v0.3.0/Hitode-0.3.0-ios.ipa",
           "size": 64914363,
           "localizedDescription": "Hitode 0.3.0 adds native Direct3D 7, 10, and 11 support, external gamepad mapping, disc installer and multi-format disc image support, and performance and compatibility improvements. / Hitode 0.3.0 新增原生 Direct3D 7/10/11 渲染支持、外接手柄映射、光盘安装与多格式镜像挂载，并提升了性能与兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Direct3D 7 / 10 / 11:** Added native GPU-accelerated Direct3D 7, 10, and 11 rendering (including earlier DirectDraw 3D interfaces), further expanding game compatibility.\r\n- **Gamepad & Mobile Experience:** Added external gamepad support with customizable button and stick mapping on macOS, iOS, and Android; added custom window scaling on mobile; added a cache and storage management view and reduced Android app footprint.\r\n- **Disc Installers, Images & Setup:** Added support for running disc installers, companio...",
           "minOSVersion": "16.2"
@@ -97,7 +97,7 @@
         {
           "version": "0.2.9",
           "date": "2026-11-21T17:36:09Z",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.2.9/Hitode-0.2.9-ios.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/hitode-project/hitode/releases/download/v0.2.9/Hitode-0.2.9-ios.ipa",
           "size": 65252154,
           "localizedDescription": "Hitode 0.2.9 improves performance in heavy scenes with multicore execution and GPU-side Direct3D 9, adds mobile custom keys, and expands video, audio, and text compatibility. / Hitode 0.2.9 提升了高负载场景的性能（支持多核计算与 Direct3D 9 GPU 渲染），移动端新增自定义按键，并扩展了音视频与文字兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Performance:** Improved frame rates and responsiveness in heavy scenes, effect animations, and audio decoding through multicore execution, a resident translation tier, and GPU-side Direct3D 9 rendering; fixed frame pacing for worker-thread GDI drawing.\r\n- **Video & Audio:** Expanded movie playback and seeking compatibility for WMV/ASF and MPEG (DirectShow/VMR fixes), fixed window transitions around movie playback, and resolved DirectSound buffering, device enumeration, and `waveOut` playback issues.\r\n- **Graphic...",
           "minOSVersion": "16.2"
@@ -105,7 +105,7 @@
         {
           "version": "0.2.8",
           "date": "2026-11-14T13:49:00Z",
-          "downloadURL": "https://github.com/hitode-project/hitode/releases/download/v0.2.8/Hitode-0.2.8-ios.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/hitode-project/hitode/releases/download/v0.2.8/Hitode-0.2.8-ios.ipa",
           "size": 63424983,
           "localizedDescription": "Hitode 0.2.8 expands iOS and Android launcher support and improves video, audio, text, and UI compatibility across games. / Hitode 0.2.8 完善了 iOS 与 Android 端体验，并全面提升了音视频、字体渲染与界面交互的兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Launcher & Library:** Added manual library sorting, an option to remove managed game copies when deleting a game, Traditional Chinese (Big5) encoding selection, pause-menu fast-forward key mode, earlier exit during loading, and direct settings links on launch failures.\r\n- **iOS:** Enabled built-in JIT inside LiveContainer, improved StikJIT / RemotePairing connection discovery, and declared the increased-memory-limit entitlement with installation guidance when missing.\r\n- **Android:** Added direct access to writable external storage, streamlined storage permission and folder import ...",
           "minOSVersion": "16.2"
@@ -128,16 +128,16 @@
       "version": "0.2.0",
       "versionDate": "2026-11-04T03:29:04Z",
       "versionDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads wit...",
-      "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
-      "iconURL": "https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
       "size": 186400561,
       "versions": [
         {
           "version": "0.2.0",
           "date": "2026-11-04T03:29:04Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
           "size": 186400561,
           "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads wit...",
           "minOSVersion": "18.0"
@@ -145,7 +145,7 @@
         {
           "version": "0.1.3",
           "date": "2026-10-03T16:49:54Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
           "size": 145554426,
           "localizedDescription": "### New\n- **In-app JIT: no StikDebug needed.** Madeira can enable JIT by itself through a bundled helper built on StikJIT. On iOS 27 it pairs with the iPhone it runs on: in Settings › Privacy & Security › Developer Mode, tap **Pair with Madeira** and enter the PIN Madeira shows. No computer needed. On iOS 26, import a pairing file instead. The pairing is kept in the Keychain. StikDebug still works. (#127)\n- **Play turns JIT on for you.** If JIT is off, Play enables it and then starts the game. The button reads **Starting JIT** meanwhile.\n- **Madeira JIT shortcut (iOS 27, optional).** LocalDevVPN's loopback does not work over cellular data. The shortcut connects LocalDevVPN, turns Cellular Data off when there is no Wi-Fi, and puts both back once the game has started, along with any VPN you ...",
           "minOSVersion": "18.0"
@@ -153,7 +153,7 @@
         {
           "version": "0.1.2",
           "date": "2026-10-03T05:43:06Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
           "size": 142471753,
           "localizedDescription": "### Fixed\n- **Direct3D 9 and Direct3D 11 games run on iOS 26 again.** The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's **Enable JIT** ...",
           "minOSVersion": "18.0"
@@ -161,7 +161,7 @@
         {
           "version": "0.1.1",
           "date": "2026-10-02T08:54:33Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
           "size": 142473173,
           "localizedDescription": "### Fixed\n- **Games start on iOS 26 again for free-Apple-ID installs.** Those installs get a smaller (63 GB) address map, on which Madeira's JIT memory setup failed, so every launch ended with \"The session could not start\". (#109)\n- Enabling JIT from StikDebug's own app list no longer crashes Madeira when a game starts. Madeira now explains how to enable JIT from its own Enable JIT button instead. (#109)\n- When a session can't start, Madeira now says why. (#109)\n- Games with a shared data section that isn't aligned to the iPhone's 16 KB memory pages now load. (#110)\n- Small 64-bit games built without relocation data now start. (#111)\n- The user profile's `AppData\\LocalLow` folder now exists. Games and Steam components that keep files there work, and some no longer crash at start. (#112)\n- ...",
           "minOSVersion": "18.0"
@@ -169,7 +169,7 @@
         {
           "version": "0.1.0",
           "date": "2026-10-01T08:46:35Z",
-          "downloadURL": "https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
           "size": 142433883,
           "localizedDescription": "Madeira runs Windows PC games on iPhone in a single app: FEX-Emu translates x86-64 to ARM64, a Wine 11 fork runs as ARM64EC, DXMT maps Direct3D 11 to Metal, and Direct3D 12 runs natively.\n\n### Install\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device. Settings should show both JIT and Memory+ green before you play.\n- Games need JIT: enable it with StikDebug (the app's **Enable JIT** button). Settings shows JIT and Memory+ status and says **Ready to play** when both are on.\n- Requires iOS 17 or later; the interface is designed for iOS 26.\n\n### In this build\n- Liquid metal in place of Liquid Glass on the nav...",
           "minOSVersion": "18.0"
@@ -198,16 +198,16 @@
       "version": "2.4.8",
       "versionDate": "2026-12-06T14:02:10Z",
       "versionDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
-      "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+      "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
       "localizedDescription": "基于自定义规则的番剧采集应用，支持流媒体在线观看、弹幕与实时超分辨率。",
-      "iconURL": "https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
+      "iconURL": "https://ghfast.top/https://raw.githubusercontent.com/Predidit/Kazumi/main/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024%401x.png",
       "tintColor": "7CC576",
       "size": 30473508,
       "versions": [
         {
           "version": "2.4.8",
           "date": "2026-12-06T14:02:10Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.8/Kazumi_ios_2.4.8_no_sign.ipa",
           "size": 30473508,
           "localizedDescription": "- 新增 windows/Linux 平台计算着色器支持以加速超分辨率计算\r\n- 修复 windows 平台 msix 打包格式特定情况下的存储初始化问题\r\n- 修复 Linux 平台多屏输出下的缩放问题",
           "minOSVersion": "15.0"
@@ -215,7 +215,7 @@
         {
           "version": "2.4.7",
           "date": "2026-11-26T05:31:42Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.7/Kazumi_ios_2.4.7_no_sign.ipa",
           "size": 30376353,
           "localizedDescription": "- 修复 Linux 平台偶发的崩溃问题 (@Predidit)\r\n- 修复 windows 平台偶发的崩溃问题 (#2876) (@Predidit)\r\n- 修复部分规则来源下载只能下载到首个片段的问题 (#2886) (@wanxinlei1)\r\n- 修复桌面平台调整窗体大小时图片闪烁的问题 (@LiggMax)\r\n- 优化 windows/Linux 平台超分辨率性能 (@Predidit)",
           "minOSVersion": "15.0"
@@ -223,7 +223,7 @@
         {
           "version": "2.4.6",
           "date": "2026-11-22T05:42:23Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.6/Kazumi_ios_2.4.6_no_sign.ipa",
           "size": 30369553,
           "localizedDescription": "- 修复 Bangumi 同步无法使用的问题",
           "minOSVersion": "15.0"
@@ -231,7 +231,7 @@
         {
           "version": "2.4.5",
           "date": "2026-11-21T05:56:21Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.5/Kazumi_ios_2.4.5_no_sign.ipa",
           "size": 30370674,
           "localizedDescription": "- 重新设计播放页的选集与评论面板\r\n- 番剧详情页的评分编辑在窄屏上改为底部面板\r\n- 追番页头部随列表滚动，竖屏可显示更多内容 (#2859)\r\n- 优化 Material 3 Expressive 组件的选中配色与过渡动画\r\n- 精简各页面的说明文案\r\n- 修复 Linux 下部分 NVIDIA 设备画面偏移到左下角的问题 (#2838)\r\n- 修复 Windows 启动后画面偶发拉伸的问题",
           "minOSVersion": "15.0"
@@ -239,7 +239,7 @@
         {
           "version": "2.4.4",
           "date": "2026-11-12T10:27:44Z",
-          "downloadURL": "https://github.com/Predidit/Kazumi/releases/download/2.4.4/Kazumi_ios_2.4.4_no_sign.ipa",
+          "downloadURL": "https://ghfast.top/https://github.com/Predidit/Kazumi/releases/download/2.4.4/Kazumi_ios_2.4.4_no_sign.ipa",
           "size": 30341213,
           "localizedDescription": "- 适配 flutter 3.50",
           "minOSVersion": "15.0"
