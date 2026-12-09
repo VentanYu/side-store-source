@@ -69,15 +69,23 @@
       "bundleIdentifier": "org.hitode.launcher",
       "developerName": "hitode-project",
       "subtitle": "在 iPhone / iPad 上运行 Windows 视觉小说",
-      "version": "0.3.1",
-      "versionDate": "2026-12-04T19:14:21Z",
-      "versionDescription": "Hitode 0.3.1 adds save backup and encrypted cross-device sync, macOS in-app updates, UDF and multi-disc switching, and performance and compatibility improvements. / Hitode 0.3.1 新增存档备份与加密跨端同步、macOS 应用内更新、UDF 光盘镜像与多碟切换，并提升了性能与兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Save Backup & Sync:** Added automatic save backup, import/export, and end-to-end encrypted cross-device sync over LAN, WebDAV, and S3.\r\n- **macOS In-App Updates & Launcher:** Added signed in-app updates on macOS, quick multi-disc switching, UDF optical image support, and desktop and mobile UI refinements.\r\n- **Performance & Mobile Experience:** Improved Direct3D 7/9 rendering, frame pacing, and software video decoding; reduced Android stutter, launch crashes, and touch/audio issues.\r\n- **Audio & Compatibility:** Added OpenAL support and...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.1/Hitode-0.3.1-ios.ipa",
+      "version": "0.3.2",
+      "versionDate": "2026-12-09T02:56:58Z",
+      "versionDescription": "Hitode 0.3.2 improves rendering performance and power efficiency, refines touch, UI, and save management, and expands Direct3D 9, media, and Wine compatibility. / Hitode 0.3.2 提升了渲染性能与功耗表现，优化了触控、界面与存档管理体验，并扩展了 Direct3D 9、多媒体与 Wine 兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Performance & Power:** Reduced frame drops, stutter spikes, and idle power draw across Direct3D 9, DirectDraw, polling loops, and mobile performance scheduling.\r\n- **Graphics & Media:** Fixed `COPY` presentation tearing, expanded Direct3D 9 shader and D3DX9 compatibility, broadened DirectShow video format support, and fixed MIDI synthesis clicks and clipping.\r\n- **Mobile & Launcher:** Improved hover-dependent touch taps, touch responsiveness, UI transitions, memory stability, save discovery, and save-folder auto-tracking.\r\n- **Win...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.2/Hitode-0.3.2-ios.ipa",
       "localizedDescription": "基于自研 x86 → ARM64 JIT 与 Wine 的 Windows 视觉小说运行器，支持 Metal 渲染、存档同步、光盘镜像与 VNDB 元数据。需要 iOS 16.2 及以上与 A12 及以上设备，JIT 需配合 StikDebug 使用。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
       "tintColor": "2E3A66",
-      "size": 68409236,
+      "size": 69603685,
       "versions": [
+        {
+          "version": "0.3.2",
+          "date": "2026-12-09T02:56:58Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.2/Hitode-0.3.2-ios.ipa",
+          "size": 69603685,
+          "localizedDescription": "Hitode 0.3.2 improves rendering performance and power efficiency, refines touch, UI, and save management, and expands Direct3D 9, media, and Wine compatibility. / Hitode 0.3.2 提升了渲染性能与功耗表现，优化了触控、界面与存档管理体验，并扩展了 Direct3D 9、多媒体与 Wine 兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Performance & Power:** Reduced frame drops, stutter spikes, and idle power draw across Direct3D 9, DirectDraw, polling loops, and mobile performance scheduling.\r\n- **Graphics & Media:** Fixed `COPY` presentation tearing, expanded Direct3D 9 shader and D3DX9 compatibility, broadened DirectShow video format support, and fixed MIDI synthesis clicks and clipping.\r\n- **Mobile & Launcher:** Improved hover-dependent touch taps, touch responsiveness, UI transitions, memory stability, save discovery, and save-folder auto-tracking.\r\n- **Win...",
+          "minOSVersion": "16.2"
+        },
         {
           "version": "0.3.1",
           "date": "2026-12-04T19:14:21Z",
