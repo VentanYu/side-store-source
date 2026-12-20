@@ -69,15 +69,23 @@
       "bundleIdentifier": "org.hitode.launcher",
       "developerName": "hitode-project",
       "subtitle": "在 iPhone / iPad 上运行 Windows 视觉小说",
-      "version": "0.3.3",
-      "versionDate": "2026-12-14T09:09:16Z",
-      "versionDescription": "Hitode 0.3.3 improves controller, touch, and stylus controls, adds per-game screenshots and font management, improves performance, and expands Direct3D 8/9, media, and game compatibility. / Hitode 0.3.3 优化了手柄、触控与手写笔操作，新增按游戏截图与字体管理，提升了运行性能，并增强了 Direct3D 8/9、音视频与游戏兼容性。\n\n## Changes / 更新内容\n\n- **Controls & Launcher:** Added a quick radial menu, stylus support, upgraded controller controls and full UI navigation, per-game screenshots, and custom launch arguments.\n- **Fonts & Locale:** Added game and system font loading with launcher font management and missing-font hints, and aligned regional time zones and locale settings automatically.\n- **Graphics & Media:** Added Direct3D 8 support, fixed windowed and resizing display issues, and enhanced audio and video playback compatibility.\n- **Performan...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.3/Hitode-0.3.3-ios.ipa",
+      "version": "0.3.4",
+      "versionDate": "2026-12-20T18:00:39Z",
+      "versionDescription": "Hitode 0.3.4 adds Direct3D 9Ex support and a unified audio mixer, lowers memory usage, improves graphics, media, and game compatibility, and updates the launcher with new library styles and cover management. / Hitode 0.3.4 新增 Direct3D 9Ex 支持与统一音频混音，降低了内存占用，提升了画面、音视频与游戏兼容性，并更新了游戏库风格与封面管理。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Graphics & Media:** Added core Direct3D 9Ex support, unified audio mixing for steadier playback, and improved fullscreen, multi-window, and video compatibility.\r\n- **Performance & Compatibility:** Reduced memory usage and rendering overhead, and improved overall game compatibility and stability on macOS and mobile.\r\n- **Launcher:** Added new library styles, cover management, and smoother high-refresh-rate browsing.\r\n\r\n- **画面与音视频**：新增 Direct3D 9Ex 核心支持，统一音频混音以提升播放稳定性，并改善全屏、多窗口与视频...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.4/Hitode-0.3.4-ios.ipa",
       "localizedDescription": "基于自研 x86 → ARM64 JIT 与 Wine 的 Windows 视觉小说运行器，支持 Metal 渲染、存档同步、光盘镜像与 VNDB 元数据。需要 iOS 16.2 及以上与 A12 及以上设备，JIT 需配合 StikDebug 使用。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
       "tintColor": "2E3A66",
-      "size": 69999147,
+      "size": 70525891,
       "versions": [
+        {
+          "version": "0.3.4",
+          "date": "2026-12-20T18:00:39Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.4/Hitode-0.3.4-ios.ipa",
+          "size": 70525891,
+          "localizedDescription": "Hitode 0.3.4 adds Direct3D 9Ex support and a unified audio mixer, lowers memory usage, improves graphics, media, and game compatibility, and updates the launcher with new library styles and cover management. / Hitode 0.3.4 新增 Direct3D 9Ex 支持与统一音频混音，降低了内存占用，提升了画面、音视频与游戏兼容性，并更新了游戏库风格与封面管理。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Graphics & Media:** Added core Direct3D 9Ex support, unified audio mixing for steadier playback, and improved fullscreen, multi-window, and video compatibility.\r\n- **Performance & Compatibility:** Reduced memory usage and rendering overhead, and improved overall game compatibility and stability on macOS and mobile.\r\n- **Launcher:** Added new library styles, cover management, and smoother high-refresh-rate browsing.\r\n\r\n- **画面与音视频**：新增 Direct3D 9Ex 核心支持，统一音频混音以提升播放稳定性，并改善全屏、多窗口与视频...",
+          "minOSVersion": "16.2"
+        },
         {
           "version": "0.3.3",
           "date": "2026-12-14T09:09:16Z",
@@ -108,14 +116,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.0/Hitode-0.3.0-ios.ipa",
           "size": 64914363,
           "localizedDescription": "Hitode 0.3.0 adds native Direct3D 7, 10, and 11 support, external gamepad mapping, disc installer and multi-format disc image support, and performance and compatibility improvements. / Hitode 0.3.0 新增原生 Direct3D 7/10/11 渲染支持、外接手柄映射、光盘安装与多格式镜像挂载，并提升了性能与兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Direct3D 7 / 10 / 11:** Added native GPU-accelerated Direct3D 7, 10, and 11 rendering (including earlier DirectDraw 3D interfaces), further expanding game compatibility.\r\n- **Gamepad & Mobile Experience:** Added external gamepad support with customizable button and stick mapping on macOS, iOS, and Android; added custom window scaling on mobile; added a cache and storage management view and reduced Android app footprint.\r\n- **Disc Installers, Images & Setup:** Added support for running disc installers, companio...",
-          "minOSVersion": "16.2"
-        },
-        {
-          "version": "0.2.9",
-          "date": "2026-11-21T17:36:09Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.2.9/Hitode-0.2.9-ios.ipa",
-          "size": 65252154,
-          "localizedDescription": "Hitode 0.2.9 improves performance in heavy scenes with multicore execution and GPU-side Direct3D 9, adds mobile custom keys, and expands video, audio, and text compatibility. / Hitode 0.2.9 提升了高负载场景的性能（支持多核计算与 Direct3D 9 GPU 渲染），移动端新增自定义按键，并扩展了音视频与文字兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Performance:** Improved frame rates and responsiveness in heavy scenes, effect animations, and audio decoding through multicore execution, a resident translation tier, and GPU-side Direct3D 9 rendering; fixed frame pacing for worker-thread GDI drawing.\r\n- **Video & Audio:** Expanded movie playback and seeking compatibility for WMV/ASF and MPEG (DirectShow/VMR fixes), fixed window transitions around movie playback, and resolved DirectSound buffering, device enumeration, and `waveOut` playback issues.\r\n- **Graphic...",
           "minOSVersion": "16.2"
         }
       ],
