@@ -133,53 +133,53 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "在 iOS 上运行 Windows PC 游戏",
-      "version": "0.2.0",
-      "versionDate": "2026-11-04T03:29:04Z",
-      "versionDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads wit...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
+      "version": "0.3.3",
+      "versionDate": "2026-12-24T11:05:15Z",
+      "versionDescription": "**New since 0.3.2**\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\n**For now:** GOG cloud saves are switched off from the server until the next version.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as ni...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
-      "size": 186400561,
+      "size": 413401883,
       "versions": [
+        {
+          "version": "0.3.3",
+          "date": "2026-12-24T11:05:15Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
+          "size": 413401883,
+          "localizedDescription": "**New since 0.3.2**\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\n**For now:** GOG cloud saves are switched off from the server until the next version.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as ni...",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.3.2",
+          "date": "2026-12-24T09:54:32Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
+          "size": 405523884,
+          "localizedDescription": "**New since 0.3.1**\n- Xbox: the app no longer closes when Xbox refuses a sign-in. It shows what Xbox said instead\n- Every game page has an engine choice: Automatic, Wine iOS or Wine Linux\n- Touch buttons can have a long press delay\n- Updates for Workshop items, itch.io and Game Jolt games keep the old version, saves and mods safe until they are done\n- Save backups also take folders named Steam, Logs or Cache inside a game's own folder\n- Repairs for sound, memory, windows and Direct3D 12\n- New or updated settings for about 40 games, among them Persona 5 Royal, Deep Rock Galactic, Red Dead Redemption, State of Decay 2 and Company of Heroes 2\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.235 from camhoc/Madeira,...",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.3.1",
+          "date": "2026-12-24T08:25:26Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
+          "size": 402593416,
+          "localizedDescription": "**New since 0.3.0**\n- Xbox library, with Game Pass subscriptions and the Game Pass catalog, by Adventures\n- Logitech mice: Mouse 4 and 5 can be held (iPadOS asks for Bluetooth once)\n- Fixes for A.A.U. Black Site and Need for Speed World\n\n**Known problem:** the app can close right after an Xbox sign-in. 0.3.2 fixes that.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.234 from camhoc/Madeira, under its new name. If you already have that nightly or a newer one, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links ...",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.3.0",
+          "date": "2026-12-24T05:23:51Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
+          "size": 397516646,
+          "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Set...",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.2.0",
           "date": "2026-11-04T03:29:04Z",
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.2.0/Madeira-0.2.0.ipa",
           "size": 186400561,
           "localizedDescription": "### New\n- **More stores.** Madeira has a new **GOG** section: sign in with GOG's own login page, see your library, download and update games with the DLC you own, verify and repair them, and play with Galaxy achievements and stats (Madeira stands in for GOG Galaxy). A new **EA app** section: sign in, see your library and download games without the EA app. A new **itch.io** store shows your itch.io games and free games, and downloads and installs them, .7z archives included. **Epic Games** now handles game downloads and cloud saves together.\n- **Store tabs.** With more than one store on the library page, a row of tabs at the top (All, Steam, Other, GOG, itch.io, Epic, EA) shows one store at a time. All is the page as before; the tab you pick is remembered.\n- **Steam:**\n  - DLC downloads wit...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.3",
-          "date": "2026-10-03T16:49:54Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.1.3/Madeira-0.1.3.ipa",
-          "size": 145554426,
-          "localizedDescription": "### New\n- **In-app JIT: no StikDebug needed.** Madeira can enable JIT by itself through a bundled helper built on StikJIT. On iOS 27 it pairs with the iPhone it runs on: in Settings › Privacy & Security › Developer Mode, tap **Pair with Madeira** and enter the PIN Madeira shows. No computer needed. On iOS 26, import a pairing file instead. The pairing is kept in the Keychain. StikDebug still works. (#127)\n- **Play turns JIT on for you.** If JIT is off, Play enables it and then starts the game. The button reads **Starting JIT** meanwhile.\n- **Madeira JIT shortcut (iOS 27, optional).** LocalDevVPN's loopback does not work over cellular data. The shortcut connects LocalDevVPN, turns Cellular Data off when there is no Wi-Fi, and puts both back once the game has started, along with any VPN you ...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.2",
-          "date": "2026-10-03T05:43:06Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.1.2/Madeira-0.1.2.ipa",
-          "size": 142471753,
-          "localizedDescription": "### Fixed\n- **Direct3D 9 and Direct3D 11 games run on iOS 26 again.** The graphics layer's built-in shader library was compiled for the newest Metal version (4.1), which only iOS 27 understands, so on iOS 26 every 64-bit D3D11 game and every 32-bit D3D9 and D3D11 game failed at start-up (\"This library is using language version 4.1 which is not supported on this OS\"). The library now targets Metal 3.1, which every supported iOS accepts. Affects v0.1.0 and v0.1.1. (#129)\n\n### Install\n- Requires **iOS 26 or later**.\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device.\n- Enable JIT with Madeira's **Enable JIT** ...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.1",
-          "date": "2026-10-02T08:54:33Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.1.1/Madeira-0.1.1.ipa",
-          "size": 142473173,
-          "localizedDescription": "### Fixed\n- **Games start on iOS 26 again for free-Apple-ID installs.** Those installs get a smaller (63 GB) address map, on which Madeira's JIT memory setup failed, so every launch ended with \"The session could not start\". (#109)\n- Enabling JIT from StikDebug's own app list no longer crashes Madeira when a game starts. Madeira now explains how to enable JIT from its own Enable JIT button instead. (#109)\n- When a session can't start, Madeira now says why. (#109)\n- Games with a shared data section that isn't aligned to the iPhone's 16 KB memory pages now load. (#110)\n- Small 64-bit games built without relocation data now start. (#111)\n- The user profile's `AppData\\LocalLow` folder now exists. Games and Steam components that keep files there work, and some no longer crash at start. (#112)\n- ...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.1.0",
-          "date": "2026-10-01T08:46:35Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.1.0/Madeira-0.1.0.ipa",
-          "size": 142433883,
-          "localizedDescription": "Madeira runs Windows PC games on iPhone in a single app: FEX-Emu translates x86-64 to ARM64, a Wine 11 fork runs as ARM64EC, DXMT maps Direct3D 11 to Metal, and Direct3D 12 runs natively.\n\n### Install\n- The IPA is ad-hoc signed (no certificate) and carries the app's entitlements, including the increased memory limit. Sideload it with your own Apple ID (SideStore, AltStore, Sideloadly, Plume or similar), which signs it for your device. Settings should show both JIT and Memory+ green before you play.\n- Games need JIT: enable it with StikDebug (the app's **Enable JIT** button). Settings shows JIT and Memory+ status and says **Ready to play** when both are on.\n- Requires iOS 17 or later; the interface is designed for iOS 26.\n\n### In this build\n- Liquid metal in place of Liquid Glass on the nav...",
           "minOSVersion": "18.0"
         }
       ],
