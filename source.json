@@ -133,15 +133,23 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "在 iOS 上运行 Windows PC 游戏",
-      "version": "0.3.4",
-      "versionDate": "2026-12-24T16:41:45Z",
-      "versionDescription": "**New since 0.3.3**\n- When a game fails the same way twice, Madeira tries the fix it knows for that at the next start, and keeps it only if it helped. Each game has its own switch: \"Fix this game automatically\"\n- 32-bit programs made with .NET 6 or newer no longer stop at start over a missing language data file\n- Settings changed on a game's page are kept when Madeira is swiped away or a download ends\n- Controllers: buttons no longer reach the page behind an open window or question, and a steady rumble no longer stops after 30 seconds\n- Touch and keyboard: two controls on one key no longer let go together, and holding a key on Wine Linux survives pressing another\n- Save backups made in the first run are found by games again; removing an old version of a mod no longer takes out the new one'...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
+      "version": "0.3.6",
+      "versionDate": "2026-12-24T23:35:44Z",
+      "versionDescription": "**New since 0.3.4** (there is no public 0.3.5: everything made for it is in here)\n- Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off\n- On January 1 the app's spinners are small fireworks\n- Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux)\n- With touch controls, the iPhone vibrates where a controller would\n- Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first\n- When nothing can control the game, one line says where the touch controls are\n- \"Fix this game automatically\" reads a game's log many times faster\n- Counter-Strike 2: \"Steam's o...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
-      "size": 426374210,
+      "size": 426678915,
       "versions": [
+        {
+          "version": "0.3.6",
+          "date": "2026-12-24T23:35:44Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
+          "size": 426678915,
+          "localizedDescription": "**New since 0.3.4** (there is no public 0.3.5: everything made for it is in here)\n- Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off\n- On January 1 the app's spinners are small fireworks\n- Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux)\n- With touch controls, the iPhone vibrates where a controller would\n- Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first\n- When nothing can control the game, one line says where the touch controls are\n- \"Fix this game automatically\" reads a game's log many times faster\n- Counter-Strike 2: \"Steam's o...",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.4",
           "date": "2026-12-24T16:41:45Z",
@@ -172,14 +180,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.1/Madeira-0.3.1.ipa",
           "size": 402593416,
           "localizedDescription": "**New since 0.3.0**\n- Xbox library, with Game Pass subscriptions and the Game Pass catalog, by Adventures\n- Logitech mice: Mouse 4 and 5 can be held (iPadOS asks for Bluetooth once)\n- Fixes for A.A.U. Black Site and Need for Speed World\n\n**Known problem:** the app can close right after an Xbox sign-in. 0.3.2 fixes that.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.234 from camhoc/Madeira, under its new name. If you already have that nightly or a newer one, there is nothing new here for you.\n- Game logs are sent to the Madeira team after each run. To stop that: Settings > Logs > Send crash reports.\n\n**Source:** the source zip below is the full source this build was made from. GitHub's own \"Source code\" links ...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.0",
-          "date": "2026-12-24T05:23:51Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.0/Madeira-0.3.0.ipa",
-          "size": 397516646,
-          "localizedDescription": "**New since 0.2.0**\n- New library look, with tabs for Library, Stores, Downloads, Settings and Search\n- Game Jolt and Battle.net support\n- Game pages list the fixes for that game, each with a switch\n- Get Help: send a report from the app and get an answer for known problems\n- Mods page, sharing for touch layouts, and tools to move or remove several games at once\n- OpenGL, Vulkan and OpenCL on Metal (WineMetalGL, MetalVulkan, MetalCL), plus Wine and FEX fixes, all by BOR1NG\n- Wine 11.22, with newer FEX and DXMT\n- A second engine, Wine Linux, by @twentyrru, using work by Zagrios\n- Many fixes for crashes, memory use, controllers and single games\n\n**Before you install**\n- It installs over 0.2.0 and uses the same app ID.\n- Game logs are sent to the Madeira team after each run. To stop that: Set...",
           "minOSVersion": "18.0"
         }
       ],
