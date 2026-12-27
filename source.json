@@ -133,15 +133,31 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "在 iOS 上运行 Windows PC 游戏",
-      "version": "0.3.13",
-      "versionDate": "2026-12-26T06:40:43Z",
-      "versionDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Pointer mode on Relative, the game's own cursor is drawn while you move it with a finger, and a tap clicks there\n- A game keeps running when the launcher that started it closes by itself\n- When Steam refus...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
+      "version": "0.3.23",
+      "versionDate": "2026-12-27T03:29:03Z",
+      "versionDescription": "**New since 0.3.19** (0.3.20 to 0.3.22 were test builds: everything in them is here)\n\n<!-- news: Runtime downloads that carry on after a stall, message boxes that take taps, and fixes for Halo MCC and Fallout 76. -->\n\n**The app**\n- Downloads in Settings > Runtimes try again and go on where they stopped, instead of ending with \"The request timed out\"\n- A Steam download now says why it doesn't come from a PC on your network, and Madeira finds some PCs it used to miss\n- When Steam refuses to start a game, the start screen says so and tells you what to do, instead of \"Steam is installing content\"\n- Madeira goes back to the Library after you leave a game that was started by a launcher, instead of staying on its last picture\n- The app icon is lit from behind, and it should show your wallpaper th...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
-      "size": 435385145,
+      "size": 446446934,
       "versions": [
+        {
+          "version": "0.3.23",
+          "date": "2026-12-27T03:29:03Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+          "size": 446446934,
+          "localizedDescription": "**New since 0.3.19** (0.3.20 to 0.3.22 were test builds: everything in them is here)\n\n<!-- news: Runtime downloads that carry on after a stall, message boxes that take taps, and fixes for Halo MCC and Fallout 76. -->\n\n**The app**\n- Downloads in Settings > Runtimes try again and go on where they stopped, instead of ending with \"The request timed out\"\n- A Steam download now says why it doesn't come from a PC on your network, and Madeira finds some PCs it used to miss\n- When Steam refuses to start a game, the start screen says so and tells you what to do, instead of \"Steam is installing content\"\n- Madeira goes back to the Library after you leave a game that was started by a launcher, instead of staying on its last picture\n- The app icon is lit from behind, and it should show your wallpaper th...",
+          "minOSVersion": "18.0"
+        },
+        {
+          "version": "0.3.19",
+          "date": "2026-12-26T22:30:52Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.19/Madeira-0.3.19.ipa",
+          "size": 437829083,
+          "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need LocalDevVPN. Settings > JIT has a test button. LocalDevVPN works as before\n- Add a Game can import a game from a folder or a zip. You can pause it and go on later\n- A new app icon in frosted glass\n- The ov...",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.13",
           "date": "2026-12-26T06:40:43Z",
@@ -164,22 +180,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
           "size": 426374210,
           "localizedDescription": "**New since 0.3.3**\n- When a game fails the same way twice, Madeira tries the fix it knows for that at the next start, and keeps it only if it helped. Each game has its own switch: \"Fix this game automatically\"\n- 32-bit programs made with .NET 6 or newer no longer stop at start over a missing language data file\n- Settings changed on a game's page are kept when Madeira is swiped away or a download ends\n- Controllers: buttons no longer reach the page behind an open window or question, and a steady rumble no longer stops after 30 seconds\n- Touch and keyboard: two controls on one key no longer let go together, and holding a key on Wine Linux survives pressing another\n- Save backups made in the first run are found by games again; removing an old version of a mod no longer takes out the new one'...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.3",
-          "date": "2026-12-24T11:05:15Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.3/Madeira-0.3.3.ipa",
-          "size": 413401883,
-          "localizedDescription": "**New since 0.3.2**\n- MIDI music plays through a built-in synthesizer instead of silence\n- Screen effects (Crisp, Vivid, Cinema, Old TV, Black and white) and, on iOS 26, Smooth motion\n- Amazon Games store: sign in, install and play what you own there\n- Compatibility page in Settings: how each game ran when tested, and on which build\n- Aspect ratio mods, button macros, a radial menu for touch, a screenshot button and a magnifier\n- Xbox cloud saves repaired\n- Wine Linux can start Helldivers 2 and Back 4 Blood from Steam\n- Many repairs for DirectX 9, 11 and 12, controllers, video and OpenGL\n\n**For now:** GOG cloud saves are switched off from the server until the next version.\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as ni...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.2",
-          "date": "2026-12-24T09:54:32Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.2/Madeira-0.3.2.ipa",
-          "size": 405523884,
-          "localizedDescription": "**New since 0.3.1**\n- Xbox: the app no longer closes when Xbox refuses a sign-in. It shows what Xbox said instead\n- Every game page has an engine choice: Automatic, Wine iOS or Wine Linux\n- Touch buttons can have a long press delay\n- Updates for Workshop items, itch.io and Game Jolt games keep the old version, saves and mods safe until they are done\n- Save backups also take folders named Steam, Logs or Cache inside a game's own folder\n- Repairs for sound, memory, windows and Direct3D 12\n- New or updated settings for about 40 games, among them Persona 5 Royal, Deep Rock Galactic, Red Dead Redemption, State of Decay 2 and Company of Heroes 2\n\n**Before you install**\n- It installs over the version you have and uses the same app ID.\n- It is the same build as nightly 0.2.235 from camhoc/Madeira,...",
           "minOSVersion": "18.0"
         }
       ],
