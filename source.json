@@ -133,15 +133,23 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "在 iOS 上运行 Windows PC 游戏",
-      "version": "0.3.23",
-      "versionDate": "2026-12-27T03:29:03Z",
-      "versionDescription": "**New since 0.3.19** (0.3.20 to 0.3.22 were test builds: everything in them is here)\n\n<!-- news: Runtime downloads that carry on after a stall, message boxes that take taps, and fixes for Halo MCC and Fallout 76. -->\n\n**The app**\n- Downloads in Settings > Runtimes try again and go on where they stopped, instead of ending with \"The request timed out\"\n- A Steam download now says why it doesn't come from a PC on your network, and Madeira finds some PCs it used to miss\n- When Steam refuses to start a game, the start screen says so and tells you what to do, instead of \"Steam is installing content\"\n- Madeira goes back to the Library after you leave a game that was started by a launcher, instead of staying on its last picture\n- The app icon is lit from behind, and it should show your wallpaper th...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.23/Madeira-0.3.23.ipa",
+      "version": "0.3.30",
+      "versionDate": "2026-12-28T04:27:03Z",
+      "versionDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run again uses settings that worked for other players on the same game and phone, and keeps that list up to date.\n- **Store covers:** Battle.net and the other stores' apps get a cover instead of a black ca...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
-      "size": 446446934,
+      "size": 447767867,
       "versions": [
+        {
+          "version": "0.3.30",
+          "date": "2026-12-28T04:27:03Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.30/Madeira-0.3.30.ipa",
+          "size": 447767867,
+          "localizedDescription": "<!-- news: Madeira 0.3.30 is out, with a new Report button, rumble on the iPhone, an up-to-date JIT helper and fixes for many games. -->\n## What's new\n- **Report button:** Get Help is now Report. Say what happened in a sentence or two and send it with your log. If a setting is known to help, one tap adds it and Madeira tries it on your next start.\n- **Rumble:** when your controller can't rumble, the iPhone does it. The first time a controller connects, Madeira gives one short buzz and asks if you felt it. You'll find it under Settings > Pointer and touch.\n- **Settings that worked:** auto run again uses settings that worked for other players on the same game and phone, and keeps that list up to date.\n- **Store covers:** Battle.net and the other stores' apps get a cover instead of a black ca...",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.23",
           "date": "2026-12-27T03:29:03Z",
@@ -172,14 +180,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.6/Madeira-0.3.6.ipa",
           "size": 426678915,
           "localizedDescription": "**New since 0.3.4** (there is no public 0.3.5: everything made for it is in here)\n- Christmas look on December 24 and 25: snow and lights in the Library and on the starting screen, with soft fireworks while a game starts. The snowflake button at the top of the Library changes it or turns it off\n- On January 1 the app's spinners are small fireworks\n- Pause in the in-game menu holds a game that has no pause of its own (not on Wine Linux)\n- With touch controls, the iPhone vibrates where a controller would\n- Touch controls can hide when nobody uses them: \"Hide when not used\" in the in-game menu, set to Never at first\n- When nothing can control the game, one line says where the touch controls are\n- \"Fix this game automatically\" reads a game's log many times faster\n- Counter-Strike 2: \"Steam's o...",
-          "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.4",
-          "date": "2026-12-24T16:41:45Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.4/Madeira-0.3.4.ipa",
-          "size": 426374210,
-          "localizedDescription": "**New since 0.3.3**\n- When a game fails the same way twice, Madeira tries the fix it knows for that at the next start, and keeps it only if it helped. Each game has its own switch: \"Fix this game automatically\"\n- 32-bit programs made with .NET 6 or newer no longer stop at start over a missing language data file\n- Settings changed on a game's page are kept when Madeira is swiped away or a download ends\n- Controllers: buttons no longer reach the page behind an open window or question, and a steady rumble no longer stops after 30 seconds\n- Touch and keyboard: two controls on one key no longer let go together, and holding a key on Wine Linux survives pressing another\n- Save backups made in the first run are found by games again; removing an old version of a mod no longer takes out the new one'...",
           "minOSVersion": "18.0"
         }
       ],
