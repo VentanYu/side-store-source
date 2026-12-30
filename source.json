@@ -12,15 +12,23 @@
       "bundleIdentifier": "org.animeko.animeko",
       "developerName": "open-ani",
       "subtitle": "一站式弹幕追番平台",
-      "version": "6.5.0",
-      "versionDate": "2026-12-29T13:30:57Z",
-      "versionDescription": "- 支持 DLNA 投屏到局域网电视，覆盖 Android 手机和平板、iOS 与桌面端，可遥控播放、自动切集，并在兼容设备上开启电视弹幕\n- 搜索支持关键词、番剧编号及番剧或剧集链接，并优化搜索建议 (#3503 by @rinnein)\n- Jellyfin 支持串流与转码播放，全平台支持外挂字幕并记住字幕选择 (#3726 by @chisaato)\n- 新增评论详情页和回复通知，可查看完整回复、从通知定位回复，并删除自己发布的评论\n- 新增弹幕质量筛选，可按评分切换弹幕档位，电视端支持使用遥控器调整 (#3774 by @GeneralK1ng)\n- 改进资源自动搜索与匹配，支持识别数据源使用的不同译名，以及收录在正篇页面中的 OVA\n\n----\n\n- 评论编辑器支持选中文字设置格式、批量上传图片和粘贴识别链接，图片以独立图片块显示，上传失败时可重试\n- 弹幕优先加载经过过滤的内容，各来源的弹幕加载完成后即可显示，减少等待 (#3754 by @GeneralK1ng)\n- 直接下载的视频文件在完成前增加可播放性检查，并明确提示无法播放的文件\n- 人物和角色详情支持复制姓名与基本信息，简介可选中文字，通过「显示更多」展开\n- 人物详情的参与作品支持显示配音作品与配音身份\n- 完善繁体中文台湾地区翻译 (#3670 by @monarchsofchaos004-gif)\n- 优化图片查看器的操作与关闭体验 (#3679 by @GeneralK1ng)\n- 手动查找资源时自动填入所选数据源的搜索关键词，并改善特殊符号、短词及剧场版等名称的关键词提取\n- 下载选源默认使用自动匹配，并在本次会话中保留选源模式和列表位置\n- 下载进度与速度实时更新，恢复历史缓存时增加完整性校验，避免损坏的缓存被标记为可播放 (#3821 by @leng-yue)\n- 缩短桌面端点击「重启...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.5.0/ani-6.5.0.ipa",
+      "version": "6.5.1",
+      "versionDate": "2026-12-30T00:22:07Z",
+      "versionDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.0...v6.5.1\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-arm64-v8a.apk\n\n[githu...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
       "localizedDescription": "集找番、追番、看番于一体的追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "6FB3E8",
-      "size": 49912940,
+      "size": 49913460,
       "versions": [
+        {
+          "version": "6.5.1",
+          "date": "2026-12-30T00:22:07Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.5.1/ani-6.5.1.ipa",
+          "size": 49913460,
+          "localizedDescription": "- 修复 macOS 13.3 至 15.3 系统上无法播放视频的问题\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.0...v6.5.1\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-macos-aarch64.dmg\n\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-universal.apk\n\n[github-android-arm64-v8a]: https://github.com/open-ani/ani/releases/download/v6.5.1/ani-6.5.1-arm64-v8a.apk\n\n[githu...",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "6.5.0",
           "date": "2026-12-29T13:30:57Z",
@@ -51,14 +59,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.3.0/ani-6.3.0.ipa",
           "size": 46485035,
           "localizedDescription": "- 数据源选择支持手动查找模式，支持直接浏览数据源剧集并记住选择，方便后续切集，同时优化 BT 资源搜索、筛选和列表展示\r\n- 新增热度排行页，可浏览完整的 Bangumi 动画热度榜\r\n- 大幅提升分季拆分放送的动画的选集准确性\r\n- Android 和 iOS 支持系统画中画播放 (#3466 by @GeneralK1ng)\r\n- 优化播放器截图体验，新增角落预览，支持查看、复制与系统分享\r\n- 观看进度支持离线处理, 上线后自动同步\r\n- 剧集列表按正片、特别篇等类型分组，上一集、下一集与自动连播只在同类型剧集之间切换\r\n- 优化 Windows 平台的兼容性和性能\r\n\r\n----\r\n\r\n新功能: \r\n- 改进在线视频插播广告过滤并默认开启，优化起播和续播速度，修复桌面端播放进度跳动，并在 iOS 提供广告过滤开关 (#3471 by @NihilDigit)\r\n- 支持折叠屏的半折叠模式，可在设置关闭 (#3446 by @U29kaXVt)\r\n- PikPak 失败时自动回退 BT 引擎 (#3444 by @NihilDigit)\r\n- Windows 支持多点触控与触控笔输入，图片查看器可双指缩放，改善触摸拖动的响应 (#3461 by @NihilDigit)\r\n- 播放器弹幕设置支持来源管理与时间校准 (#3480 by @Tsukumi233)\r\n- 重新设计数据源设置页，按订阅和自定义分组，订阅支持名称、描述、图标与详情页，可批量启用或禁用数据源，订阅内数据源改名后保留启用状态\r\n- 缓存选源支持手动查找，选定一集后可沿同一线路批量下载其他剧集\r\n- 资源自动匹配支持在主名称搜索失败时尝试季度别名和系列名，并优先使用此前搜索成功的关键词\r\n- 自动匹配与手动选集支持分段放送番剧的整季合并页及连续编号，改善后半部分的剧集对应关系\r\n- 电视版支持 An...",
-          "minOSVersion": "16.0"
-        },
-        {
-          "version": "6.2.0",
-          "date": "2026-09-26T14:00:29Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.2.0/ani-6.2.0.ipa",
-          "size": 45401084,
-          "localizedDescription": "- 安卓 TV 版已发布，全新设计精美 UI，更多功能开发中\r\n- 新增显示缓冲进度条，优化缓冲机制\r\n- 新增系列关系图，直观展示正片、续集、番外与衍生作品\r\n- 新增按线路批量缓存\r\n- 支持发送自定义位置和颜色的弹幕\r\n- 搜索支持年份与季度筛选 (#3396 by @Bonger34)\r\n- 新增 GitHub 账号绑定，贡献者可认证以免除广告\r\n\r\n----\r\n\r\n- 新增 Bangumi 收藏冲突处理，可对照两侧收藏、选择保留内容或采用较新的记录，并在合并后同步刷新收藏列表\r\n- 新增「显示原名」设置，可在条目、剧集、搜索、收藏和播放等页面显示原始名称 (#3451 by @azusachino)\r\n- 桌面端图片查看器支持独立窗口、缩放、保存、复制及拖出图片到其他应用，并支持触摸板手势\r\n- 人物与角色页面支持发表评论、回复、表情、点赞和举报\r\n- 剧集卡片支持显示剧照、播放进度和已看完标记，可在设置中关闭剧照显示，翻页时及时清除上一页图片\r\n- 桌面端播放页支持拖入本地视频文件，在当前剧集中直接播放\r\n- 缓存详情页显示下载器状态、视频地址解析进度、连接情况及最近错误，便于排查下载停滞\r\n- 已缓存剧集支持显示观看进度\r\n- 账号设置支持换绑邮箱，以及在保留其他登录方式时解绑邮箱\r\n- 时间表支持显示「时间未定」，跨午夜自动切换日期，并修正剧集播出时间与开播状态判断\r\n- 首次启动直接进入主界面，网络检测失败时显示提示，主题与代理可在设置中调整\r\n- 自动选源优先使用本地缓存，在线资源无结果时可回退到 BT 资源，并优化匹配与等待策略\r\n- 优化数据源线路展示，保留网站原有名称、分组和顺序，避免同名线路被合并\r\n- 优化下载管理，批量暂停、继续和删除按操作顺序执行，减少重复创建任务，切换条目时保持标题显示\r\n- 优化列表封面加载及人物、制作人员信息缓存，减少...",
           "minOSVersion": "16.0"
         }
       ],
