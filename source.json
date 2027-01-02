@@ -12,15 +12,23 @@
       "bundleIdentifier": "org.animeko.animeko",
       "developerName": "open-ani",
       "subtitle": "一站式弹幕追番平台",
-      "version": "6.6.0",
-      "versionDate": "2026-12-30T23:24:33Z",
-      "versionDescription": "- 新增从哔哩哔哩导入追番和观看进度，扫码登录后自动对应 Bangumi 条目，预览修改并确认后写入收藏 (#3824, #3825 by @leng-yue)\n- 桌面端画质增强新增「均衡」档，效果和性能开销介于「性能优先」与「最高质量」之间\n- 播放器的图标按钮在鼠标悬停或长按时显示功能提示\n- macOS 支持选择和播放带内封字幕的资源，不再将其标记为不支持播放\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n- 画质增强和画面比例菜单的标题与选项更易区分，当前选中项以主题色和对勾标出\n- 降低资源标题匹配时的内存开销 (#3787 by @zolicat)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复宽屏下点击海报样式的搜索结果可能闪退的问题 (#3792 by @Claniel)\n- 修复宽屏搜索页已是列表布局时，选择被截断的搜索结果可能闪退的问题\n- 修复条目首次加载被中断后缺少剧集、无法选集播放的问题 (#3807 by @vaz1306011)\n- 修复收藏页和「继续观看」刷新中途被打断后，条目缺少剧集、无法选集播放的问题\n- 修复数据源订阅更新失败后要等一小时才重试的问题，新安装时网络尚未就绪也能很快获取在线数据源 (#3344 by @GrahamZen)\n- 修复 Windows 上缓存目录设在网络映射盘时，启动后被改回 C 盘的问题\n- 修复部分数据源中 sp02 等特殊剧集编号丢失的问题，并改进特殊剧集的排序 (#3833 by @ShiroKSH)\n- 修复缓存下载的播放链接过期后任务...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01.ipa",
+      "version": "6.5.2",
+      "versionDate": "2027-01-02T01:19:24Z",
+      "versionDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/op...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
       "localizedDescription": "集找番、追番、看番于一体的追番平台，支持 Bangumi 云收藏同步、离线缓存、BitTorrent 下载与弹幕云过滤。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/open-ani/animeko/main/app/ios/Animeko/Assets.xcassets/AppIcon.appiconset/1024.png",
       "tintColor": "6FB3E8",
-      "size": 50146247,
+      "size": 49912613,
       "versions": [
+        {
+          "version": "6.5.2",
+          "date": "2027-01-02T01:19:24Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.5.2/ani-6.5.2.ipa",
+          "size": 49912613,
+          "localizedDescription": "- 修复宽屏下从搜索结果打开番剧时可能闪退的问题 (#3792 by @Claniel)\n- 修复播放时后台查询数据源失败可能导致闪退的问题，动漫花园搜索到末页后不再继续请求下一页 (#3827 by @Mystery406)\n- 修复 iOS 打开选择数据源、弹幕列表、投屏、弹幕设置和「查看全部」等弹窗时可能闪退的问题\n- 修复播放页在后台刷新条目信息后重新查询数据源并重新加载视频的问题，暂停中的视频不会再自行开始播放\n\n----\n\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.5.1...v6.5.2\n\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\n\n[//]: # (注意: api server 依赖这个特殊分隔符)\n\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\n\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-x86_64.zip\n\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-windows-aarch64.zip\n\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.5.2/ani-6.5.2-macos-aarch64.dmg\n\n[github-android]: https://github.com/op...",
+          "minOSVersion": "16.0"
+        },
         {
           "version": "6.6.0",
           "date": "2026-12-30T23:24:33Z",
@@ -52,14 +60,6 @@
           "size": 48615556,
           "localizedDescription": "- 安全性修复，请桌面端用户立刻更新\r\n\r\n----\r\n\r\n**Full Changelog**: https://github.com/open-ani/animeko/compare/v6.4.0...v6.4.1\r\n\r\n[//]: # (ANI-SERVER-MAGIC-SEPARATOR)\r\n\r\n[//]: # (注意: api server 依赖这个特殊分隔符)\r\n\r\n[//]: # (对于所有可用的变量列表, 参考 CI release.yml 的 step release-notes)\r\n\r\n[github-win-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-x86_64.zip\r\n\r\n[github-win-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-windows-aarch64.zip\r\n\r\n[github-mac-x64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-x86_64.dmg\r\n\r\n[github-mac-aarch64]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-macos-aarch64.dmg\r\n\r\n[github-android]: https://github.com/open-ani/ani/releases/download/v6.4.1/ani-6.4.1-universal.apk\r\n\r\n[github-...",
           "minOSVersion": "16.0"
-        },
-        {
-          "version": "6.4.0",
-          "date": "2026-10-24T04:52:28Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/open-ani/animeko/releases/download/v6.4.0/ani-6.4.0.ipa",
-          "size": 48615547,
-          "localizedDescription": "- 加快桌面端网页视频解析速度\r\n- 优化季度拆分资源的弹幕匹配准确性\r\n- 新增通知中心与公告，可查看互动消息、举报处理结果和账号安全提醒，并按类型设置通知\r\n- 新增弹幕文字转换设置，支持按弹幕来源单独配置并预览转换效果 (#3536 by @GeneralK1ng)\r\n- iOS 支持 Anime4K 视频增强，提升视频画面清晰度 (#3606 by @black4der)\r\n- Windows 和 macOS 自动更新支持增量下载，减少下载流量并加快更新\r\n- 新增 JSON API 数据源\r\n- 修复一系列播放相关问题\r\n\r\n----\r\n\r\n- TV 端支持配置全局网络代理 (#3550 by @LoliWolf)\r\n- Android 支持通过包含 Bangumi 章节 ID 或剧集 ID 的 ani 链接打开指定剧集\r\n- 优化续播与换源体验，直接从记忆进度开始播放，减少重复缓冲并避免换源后进度回退\r\n- 优化剧集页播放器快捷键，切换标签页或关闭侧边栏后可直接操作视频，输入文字时避免误触快捷键 (#3542 by @Tsukumi233)\r\n- 修复桌面端在部分多显卡或渲染模式切换场景下视频黑屏、窗口空白的问题\r\n- 修复 Windows 退出播放页时可能卡死的问题\r\n- 修复 Windows 和 Linux 播放纯音频媒体时可能卡在加载中的问题\r\n- 修复 Android 播放部分 MKV 视频时无法显示压缩字幕的问题，支持 ASS 和 SRT 字幕\r\n- 修复 Android 暂停或播放结束后切换全屏时画面缩在左侧或被裁切的问题\r\n- 修复 Android 应用语言切换不生效的问题\r\n- 修复 Jellyfin 数据源切集后找不到下一集资源的问题\r\n- 修复部分网络环境下数据源因页面链接使用 HTTP 而无法加载的问题 (#3633 by @wdw89)\r...",
-          "minOSVersion": "16.0"
         }
       ],
       "minOSVersion": "16.0"
@@ -69,15 +69,23 @@
       "bundleIdentifier": "org.hitode.launcher",
       "developerName": "hitode-project",
       "subtitle": "在 iPhone / iPad 上运行 Windows 视觉小说",
-      "version": "0.3.6",
-      "versionDate": "2026-12-26T21:01:13Z",
-      "versionDescription": "## Changes since 0.3.4 / 相比 0.3.4 正式版\r\n\r\n- **Subtitles and translation** — Read and translate Japanese dialogue in a movable subtitle bar.\r\n- **Library and sync** — Connect NextMoe, Bangumi and VNDB accounts to sync play status, ratings and reviews. Playtime sync is on by default. You can also upscale covers and submit anonymous problem reports.\r\n- **Per-game settings** — Choose the region, time zone, Windows version and MIDI SoundFont for each game.\r\n- **iOS and Android** — Play directly from SMB and WebDAV shares. You can now use a physical keyboard and mouse in games on both iOS and Android. On iOS, you can copy a game folder during import if it cannot be read in place.\r\n- **Graphics and performance** — Faster Direct3D 9 rendering and lower CPU use while idle. Fixed fullscreen input iss...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.6/Hitode-0.3.6-ios.ipa",
+      "version": "0.3.7",
+      "versionDate": "2027-01-02T01:00:46Z",
+      "versionDescription": "> [!IMPORTANT]\n> Support for 64-bit games is experimental. Compatibility and performance vary by game, and some titles may fail to start or run correctly. Additional components must be downloaded before first use.\n>\n> 64 位游戏支持目前处于实验性阶段，兼容性与运行性能因游戏而异，部分游戏可能无法启动或正常运行。首次使用前需下载额外组件。\n\n## Changes since 0.3.6 / 相比 0.3.6\n\n- **64-bit games (experimental)** — Added support for 64-bit games and .NET programs, including cross-bitness process launching between 32-bit and 64-bit programs. Required components can be downloaded within Hitode.\n- **Windows launcher** — Introduced a front-end launcher that runs games natively. It finds and backs up game saves, and syncs them with your other devices.\n- **Launcher** — Improved save sync and library management, with the library, covers and preferences now synci...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
       "localizedDescription": "基于自研 x86 → ARM64 JIT 与 Wine 的 Windows 视觉小说运行器，支持 Metal 渲染、存档同步、光盘镜像与 VNDB 元数据。需要 iOS 16.2 及以上与 A12 及以上设备，JIT 需配合 StikDebug 使用。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/hitode-project/hitode/master/apps/adv-launcher/src-tauri/icons/icon.png",
       "tintColor": "2E3A66",
-      "size": 73711024,
+      "size": 67159007,
       "versions": [
+        {
+          "version": "0.3.7",
+          "date": "2027-01-02T01:00:46Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.7/Hitode-0.3.7-ios.ipa",
+          "size": 67159007,
+          "localizedDescription": "> [!IMPORTANT]\n> Support for 64-bit games is experimental. Compatibility and performance vary by game, and some titles may fail to start or run correctly. Additional components must be downloaded before first use.\n>\n> 64 位游戏支持目前处于实验性阶段，兼容性与运行性能因游戏而异，部分游戏可能无法启动或正常运行。首次使用前需下载额外组件。\n\n## Changes since 0.3.6 / 相比 0.3.6\n\n- **64-bit games (experimental)** — Added support for 64-bit games and .NET programs, including cross-bitness process launching between 32-bit and 64-bit programs. Required components can be downloaded within Hitode.\n- **Windows launcher** — Introduced a front-end launcher that runs games natively. It finds and backs up game saves, and syncs them with your other devices.\n- **Launcher** — Improved save sync and library management, with the library, covers and preferences now synci...",
+          "minOSVersion": "16.2"
+        },
         {
           "version": "0.3.6",
           "date": "2026-12-26T21:01:13Z",
@@ -108,14 +116,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.3/Hitode-0.3.3-ios.ipa",
           "size": 69999147,
           "localizedDescription": "Hitode 0.3.3 improves controller, touch, and stylus controls, adds per-game screenshots and font management, improves performance, and expands Direct3D 8/9, media, and game compatibility. / Hitode 0.3.3 优化了手柄、触控与手写笔操作，新增按游戏截图与字体管理，提升了运行性能，并增强了 Direct3D 8/9、音视频与游戏兼容性。\n\n## Changes / 更新内容\n\n- **Controls & Launcher:** Added a quick radial menu, stylus support, upgraded controller controls and full UI navigation, per-game screenshots, and custom launch arguments.\n- **Fonts & Locale:** Added game and system font loading with launcher font management and missing-font hints, and aligned regional time zones and locale settings automatically.\n- **Graphics & Media:** Added Direct3D 8 support, fixed windowed and resizing display issues, and enhanced audio and video playback compatibility.\n- **Performan...",
-          "minOSVersion": "16.2"
-        },
-        {
-          "version": "0.3.2",
-          "date": "2026-12-09T02:56:58Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/hitode-project/hitode/releases/download/v0.3.2/Hitode-0.3.2-ios.ipa",
-          "size": 69603685,
-          "localizedDescription": "Hitode 0.3.2 improves rendering performance and power efficiency, refines touch, UI, and save management, and expands Direct3D 9, media, and Wine compatibility. / Hitode 0.3.2 提升了渲染性能与功耗表现，优化了触控、界面与存档管理体验，并扩展了 Direct3D 9、多媒体与 Wine 兼容性。\r\n\r\n## Changes / 更新内容\r\n\r\n- **Performance & Power:** Reduced frame drops, stutter spikes, and idle power draw across Direct3D 9, DirectDraw, polling loops, and mobile performance scheduling.\r\n- **Graphics & Media:** Fixed `COPY` presentation tearing, expanded Direct3D 9 shader and D3DX9 compatibility, broadened DirectShow video format support, and fixed MIDI synthesis clicks and clipping.\r\n- **Mobile & Launcher:** Improved hover-dependent touch taps, touch responsiveness, UI transitions, memory stability, save discovery, and save-folder auto-tracking.\r\n- **Win...",
           "minOSVersion": "16.2"
         }
       ],
