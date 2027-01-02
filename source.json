@@ -133,15 +133,23 @@
       "bundleIdentifier": "com.willfaust.madeora",
       "developerName": "willfaust",
       "subtitle": "在 iOS 上运行 Windows PC 游戏",
-      "version": "0.3.31",
-      "versionDate": "2026-12-29T06:30:48Z",
-      "versionDescription": "<!-- news: Madeira 0.3.31 is out, with fixes for sound crashes in Resident Evil 4 (2005) and Saints Row 2, LEGO City Undercover's start, and more. -->\n## Fixes\n- **Resident Evil 4 (2005) and Saints Row 2:** the crash after a few minutes, when the game asked about a sound that had already ended, should be gone.\n- **LEGO City Undercover:** the start crash should be gone. The repair added earlier never got to run; now it does.\n- **Forza Horizon 4 from Steam:** it gets the Windows file it stopped without at the start.\n- **Wizard101 and Half-Life 2: Update:** a 32-bit program with an old built-in browser should no longer close when that browser uses its own memory.\n- **Sabbat of the Witch:** skipping a movie should no longer freeze the game. This helps any game that plays WMV or WMA movies the ...",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.31/Madeira-0.3.31.ipa",
+      "version": "0.3.35",
+      "versionDate": "2027-01-02T10:05:27Z",
+      "versionDescription": "<!-- news: Madeira 0.3.35 fixes Hi-Fi RUSH, Tomb Raider, Resident Evil movies and more, and can repair Steam games by itself. -->\n## Madeira 0.3.35\n\nEverything new since 0.3.31.\n\n**Games this should fix**\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam...",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
       "localizedDescription": "通过 FEX-Emu + Wine + DXMT 在受限制的 iOS 设备上运行 x86-64 Windows 游戏，支持 Steam 游戏库与 Steam 云存档。需要 iOS 26 及以上，并通过 StikDebug 或内置 StikJIT 启用 JIT。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/willfaust/Madeira/main/app/Madeira/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
       "tintColor": "7B68EE",
-      "size": 447796869,
+      "size": 438118744,
       "versions": [
+        {
+          "version": "0.3.35",
+          "date": "2027-01-02T10:05:27Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.35/Madeira-0.3.35.ipa",
+          "size": 438118744,
+          "localizedDescription": "<!-- news: Madeira 0.3.35 fixes Hi-Fi RUSH, Tomb Raider, Resident Evil movies and more, and can repair Steam games by itself. -->\n## Madeira 0.3.35\n\nEverything new since 0.3.31.\n\n**Games this should fix**\n- Hi-Fi RUSH (Xbox): closing by itself after a few seconds\n- Fallout 76 (Xbox): the store check when you press Play\n- Rise and Shadow of the Tomb Raider: closing because they found no screen\n- Resident Evil 2, 3, 4, 7 and Village, and the Monster Hunter Stories 3 trial: stopping at movies\n- Devil May Cry HD Collection: its WebM movies\n- Quake (2021): starts with Direct3D 11 when Vulkan is off\n- Call of Duty 4 multiplayer: the crash without a microphone\n- LEGO City Undercover: recommended settings\n- Yakuza 5 Remastered: controller input\n- Black Ops, Spec Ops: The Line and Deadpool on Steam...",
+          "minOSVersion": "18.0"
+        },
         {
           "version": "0.3.31",
           "date": "2026-12-29T06:30:48Z",
@@ -173,14 +181,6 @@
           "size": 437829083,
           "localizedDescription": "**New since 0.3.13** (0.3.14 to 0.3.18 were test builds: everything in them is here)\n\n<!-- news: Lossless Scaling frame generation, importing your own games, and Vulkan games that show FPS and can be paused. -->\n\n**The app**\n- Lossless Scaling frame generation, 2x, 3x or 4x, for DirectX 10, 11 and 12 games. You need your own copy of Lossless Scaling on the Steam account you use in Madeira. Set it up in Settings > Display and Graphics, then choose it on a game's page under Display\n- Madeira has its own VPN for JIT (needs a paid certificate and a signer that allows it), so you may not need LocalDevVPN. Settings > JIT has a test button. LocalDevVPN works as before\n- Add a Game can import a game from a folder or a zip. You can pause it and go on later\n- A new app icon in frosted glass\n- The ov...",
           "minOSVersion": "18.0"
-        },
-        {
-          "version": "0.3.13",
-          "date": "2026-12-26T06:40:43Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/willfaust/Madeira/releases/download/v0.3.13/Madeira-0.3.13.ipa",
-          "size": 435385145,
-          "localizedDescription": "**New since 0.3.6** (0.3.7 to 0.3.12 were test builds: everything in them is here)\n\n**The app**\n- A new look for the Library and the game page, with wide art and the game's own pictures. Settings > Appearance > New Library look turns it off\n- A controller now works on the starting screen and in the in-game menu\n- Mods: picking a file once is enough\n- JIT setup explains the free WireGuard app when LocalDevVPN is not installed, because LocalDevVPN left the App Store. It needs SideStore 0.7.0 or newer and Wi-Fi. If you already have LocalDevVPN, keep it: nothing changes for you\n- Touch: with Pointer mode on Relative, the game's own cursor is drawn while you move it with a finger, and a tap clicks there\n- A game keeps running when the launcher that started it closes by itself\n- When Steam refus...",
-          "minOSVersion": "18.0"
         }
       ],
       "minOSVersion": "18.0",
@@ -203,15 +203,23 @@
       "bundleIdentifier": "com.linkpass.kazumi",
       "developerName": "LinkPass",
       "subtitle": "番剧采集与在线观看",
-      "version": "3.2.4",
-      "versionDate": "2027-01-01T12:35:37Z",
-      "versionDescription": "### 新增\n\n- 新增宽屏 / iPhone 横屏双栏设置，支持设置分类搜索与液态玻璃前进/后退按钮；竖屏设置首页支持下拉搜索\n\n### 优化\n\n- 优化大屏及窗口缩放时的播放器画面实时适配，切换全屏不再重建画面\n- 更换弹幕相关图标，更贴近系统图标风格\n- 压暗 11 个系统主题色的明度与饱和度，深色模式下更沉稳耐看；Mac 端隐藏「上滑时缩小底部标签栏」开关\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / SideStore / Feather 中添加软件源 `https://linkpass888.github.io/Sideload/source.json`，即可直接安装与更新，无需手动下载 IPA。入口页 <https://linkpass888.github.io/Sideload/>\n\n**交流群：** <https://t.me/kazumiswift>",
-      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.4/Kazumi_ios_v3.2.4_no_sign.ipa",
+      "version": "3.2.5",
+      "versionDate": "2027-01-02T09:13:31Z",
+      "versionDescription": "- 修复首页「本季新番」只显示少量新番的问题，改用时间表同一份实时数据并同步刷新\n- 首页「本季新番」与「更多」列表改为从今天更新的番开始往后排，同一天内按评分排序，并对齐深夜档顺延规则\n- 优化本地 Xcode 构建时播放器全屏画面适配补丁的自动应用",
+      "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
       "localizedDescription": "基于自定义规则的番剧采集与在线观看客户端，带弹幕。原生 SwiftUI 实现，界面使用 iOS 26 的液态玻璃材质，随系统外观与辅助功能设置变化。",
       "iconURL": "https://gh.qfmc0721.cc.cd/https://raw.githubusercontent.com/LinkPass888/Kazumi-Swift/main/assets/images/logo/app-icon.png",
       "tintColor": "3FBFA8",
-      "size": 21189714,
+      "size": 21203163,
       "versions": [
+        {
+          "version": "3.2.5",
+          "date": "2027-01-02T09:13:31Z",
+          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.5/Kazumi_ios_v3.2.5_no_sign.ipa",
+          "size": 21203163,
+          "localizedDescription": "- 修复首页「本季新番」只显示少量新番的问题，改用时间表同一份实时数据并同步刷新\n- 首页「本季新番」与「更多」列表改为从今天更新的番开始往后排，同一天内按评分排序，并对齐深夜档顺延规则\n- 优化本地 Xcode 构建时播放器全屏画面适配补丁的自动应用",
+          "minOSVersion": "26.0"
+        },
         {
           "version": "3.2.4",
           "date": "2027-01-01T12:35:37Z",
@@ -242,14 +250,6 @@
           "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.1/Kazumi_ios_v3.2.1_no_sign.ipa",
           "size": 21056800,
           "localizedDescription": "### 优化\n\n- 播放内核 MPVKit 升到 1.1.1（mpv 0.42 / FFmpeg n9.1）\n- 控制层隐藏时双击快进、横拖进度、长按倍速直接生效，不用先点一下唤出控制层\n- 详情页滚动、播放缓冲、搜索与热门列表、推荐轮播等多处性能优化，减少整页重算\n- 以图搜番请求改走标准数据通道，搜索时旧请求及时取消\n- 历史记录里「清空」与「选择」互换位置，清空确认弹窗锚定清空按钮\n\n### 修复\n\n- 修复冷启动闪退：动态强调色在后台线程解析时触发隔离断言\n- 时间表触感双触发、横幅关闭按钮命中区太小\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了",
-          "minOSVersion": "26.0"
-        },
-        {
-          "version": "3.2.0",
-          "date": "2026-12-16T09:38:22Z",
-          "downloadURL": "https://gh.qfmc0721.cc.cd/https://github.com/LinkPass888/Kazumi-Swift/releases/download/v3.2.0/Kazumi_ios_v3.2.0_no_sign.ipa",
-          "size": 20629713,
-          "localizedDescription": "### 新增\n\n- Bangumi 加速拆成三项独立选线路：番剧条目（直连 / kazumi.fyi / agm.lat / chii.sarl）、时间表与榜单（直连 / kazumi.fyi）、搜索（直连 / agm.lat / chii.sarl），展开菜单显示各线路延迟。搜索、收藏榜与综合排名现在可以走公益镜像，默认 agm.lat；评论、开启 NSFW 后的搜索、受限条目与收藏同步仍直连官方\n- 强调色新增 11 种 iOS 系统配色（系统蓝、系统绿、系统靛蓝等）\n\n### 优化\n\n- 推荐页缓存跨线路兜底：换镜像或镜像拉不到时先用已有缓存顶上，不再整行消失；拉取失败时顶部横幅报错并可重新加载，提示更换镜像或检查网络\n- 加速菜单 60 秒内重复展开复用上次延迟结果，不再每次都发探测请求\n- 引导的欢迎与完成两屏重排为 iOS 原生欢迎页样式\n- 配色卡片三块改成实际在用的颜色：深色外观强调色、强调色淡底、浅色外观强调色\n\n### 修复\n\n- 修复菜单式按钮（如应用主题）切深浅色不实时变色、要退出重进才变\n- 修复深色模式下多处按钮白字盖浅色背景看不清\n- Bangumi 返回 403 时显示服务端给出的具体原因（如邮箱未验证），不再一律提示令牌被拒绝\n- 弹幕时钟硬对齐阈值随播放倍速缩放，倍速播放时弹幕不再频繁跳变对齐\n- 远程 m3u8 清单预取兼容 brotli / zstd 压缩，清单被压缩的站点也能正常起播\n- 规则站点的 Set-Cookie 正确回存，cookie 过期与删除按响应处理，登录态不再莫名丢失\n- 离线播放进度条的缓冲段直接画满\n\n### 已知问题\n\n- 番剧详情页的侧滑退出无法打断。这是 SwiftUI 原生转场机制的限制，暂时没有优化计划\n- 评论仍直连官方，官方域名不可达时评论加载不了\n\n**安装：** 在 AltStore / Si...",
           "minOSVersion": "26.0"
         }
       ],
